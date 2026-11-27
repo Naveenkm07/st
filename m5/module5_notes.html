@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 5: Software Test Automation (22CSE72.6)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --primary: #6d28d9;
+      --primary-light: #f5f3ff;
+      --blue: #0369a1;
+      --blue-light: #f0f9ff;
+      --amber: #b45309;
+      --amber-light: #fffbeb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #311042, #5b21b6);
+      color: #fff;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.4rem; font-size: 1.9rem; }
+    header p { margin: 0; opacity: 0.9; font-size: 1rem; }
+    main {
+      max-width: 1000px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+    .toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .toc strong { margin-right: 0.5rem; color: var(--primary); }
+    .toc a {
+      text-decoration: none;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .toc a:hover { background: #ede9fe; }
+    .infographic {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      margin: 1rem 0 1.5rem;
+      display: block;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 0.5rem;
+      font-size: 1.45rem;
+    }
+    h3 {
+      color: var(--primary);
+      margin: 1.4rem 0 0.5rem;
+      font-size: 1.15rem;
+    }
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0.8rem 0 1rem;
+      padding: 0.9rem;
+      background: #f1f5f9;
+      border-radius: 10px;
+    }
+    .step {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--primary);
+      padding: 0.45rem 0.8rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .arrow { font-weight: 700; color: var(--primary); font-size: 1.1rem; }
+    .layers {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin: 0.8rem 0;
+    }
+    .layer {
+      padding: 0.7rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--blue-light);
+      font-weight: 600;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 0.8rem;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      background: #fafcff;
+    }
+    .card h4 { margin: 0 0 0.4rem; color: var(--blue); }
+    .badge {
+      display: inline-block;
+      background: var(--amber-light);
+      color: var(--amber);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-bottom: 0.4rem;
+    }
+    ul { padding-left: 1.25rem; margin: 0.4rem 0; }
+    li { margin-bottom: 0.35rem; }
+    code {
+      background: #f1f5f9;
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Module 5: Software Test Automation (22CSE72.6)</h1>
+    <p>Selenium IDE &bull; Automation Architecture &bull; WebDriver &bull; ML &amp; Blockchain Testing</p>
+  </header>
+
+  <main>
+    <nav class="toc">
+      <strong>Jump to:</strong>
+      <a href="#selenium-ide">1. Selenium IDE</a>
+      <a href="#automation">2. Test Automation Architecture</a>
+      <a href="#webdriver">3. Selenium WebDriver</a>
+      <a href="#emerging">4. ML &amp; Blockchain Testing</a>
+      <a href="#case-study">5. Case Study</a>
+    </nav>
+
+    <img class="infographic" src="./infographic_m5_automation_ide.jpg" alt="Module 5 Test Automation and Selenium IDE Infographic" />
+
+    <section id="selenium-ide">
+      <h2>1. Introduction to Selenium</h2>
+      <p><strong>What is Selenium?</strong> An open-source suite of tools used to <strong>automate web browsers</strong> (Chrome, Firefox, Edge, Safari) across Windows, macOS, and Linux.</p>
+
+      <h3>1.1 Selenium IDE Installation</h3>
+      <p>Selenium IDE is a simple <strong>Record &amp; Playback</strong> browser extension (great for beginners, no heavy coding needed).</p>
+      <div class="flow">
+        <div class="step">1. Open Chrome / Firefox</div><span class="arrow">&rarr;</span>
+        <div class="step">2. Open Web Store / Add-ons</div><span class="arrow">&rarr;</span>
+        <div class="step">3. Install "Selenium IDE"</div><span class="arrow">&rarr;</span>
+        <div class="step">4. Click Toolbar Icon</div>
+      </div>
+
+      <h3>1.2 Recording &amp; Running Test Cases</h3>
+      <div class="flow">
+        <div class="step">New Project &amp; Base URL</div><span class="arrow">&rarr;</span>
+        <div class="step">Click Record</div><span class="arrow">&rarr;</span>
+        <div class="step">Do Browser Actions</div><span class="arrow">&rarr;</span>
+        <div class="step">Stop &amp; Save Test</div><span class="arrow">&rarr;</span>
+        <div class="step">Click Play &amp; Verify</div>
+      </div>
+
+      <h3>1.3 Selenium Commands (Selenese)</h3>
+      <p>Each command has 3 parts: <code>Command | Target | Value</code>.</p>
+      <div class="grid">
+        <div class="card">
+          <h4>1. Actions</h4>
+          <p>Do something on the page (<code>open</code>, <code>click</code>, <code>type</code>, <code>select</code>). Stops test if it fails.</p>
+        </div>
+        <div class="card">
+          <h4>2. Accessors</h4>
+          <p>Read and store page values into variables (<code>storeText</code>, <code>storeTitle</code>).</p>
+        </div>
+        <div class="card">
+          <h4>3. Assertions</h4>
+          <p>Verify expected results: <code>assertText</code> (stops on fail), <code>verifyTitle</code> (logs &amp; continues), <code>waitFor...</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="automation">
+      <h2>2. Software Test Automation</h2>
+      <h3>2.1 Fundamentals of Test Automation</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>When to Automate</h4>
+          <ul>
+            <li>Repetitive regression tests</li>
+            <li>Data-driven tests (100+ inputs)</li>
+            <li>Smoke tests on every build</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>When NOT to Automate</h4>
+          <ul>
+            <li>Ad hoc / exploratory testing</li>
+            <li>UI that changes daily</li>
+            <li>One-time tests</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>2.2 Design and Architecture for Automation</h3>
+      <p>Built in clean layers so if a button ID changes, you fix it in <strong>one place</strong>, not 50 scripts:</p>
+      <div class="layers">
+        <div class="layer">1. Test Scripts Layer (LoginTest, CheckoutTest)</div>
+        <div class="layer">2. Framework &amp; Business Logic (Page Object Model / Keyword / Data-Driven)</div>
+        <div class="layer">3. Object Repository &amp; Test Data (Locators, Excel / JSON / CSV)</div>
+        <div class="layer">4. Execution Engine &amp; Driver (TestNG / PyTest + WebDriver)</div>
+        <div class="layer">5. Reporting &amp; Logs (HTML Reports, Failure Screenshots)</div>
+      </div>
+    </section>
+
+    <img class="infographic" src="./infographic_m5_webdriver_emerging.jpg" alt="Module 5 Selenium WebDriver and Emerging Tech Testing Infographic" />
+
+    <section id="webdriver">
+      <h2>3. Introduction to WebDriver</h2>
+      <h3>3.1 Selenium WebDriver Architecture</h3>
+      <p>WebDriver lets you write real code (Java, Python, JS) and directly controls the real browser.</p>
+      <div class="flow">
+        <div class="step">Test Script (Java/Python)</div><span class="arrow">&rarr;</span>
+        <div class="step">W3C WebDriver Protocol (HTTP/JSON)</div><span class="arrow">&rarr;</span>
+        <div class="step">Browser Driver (ChromeDriver)</div><span class="arrow">&rarr;</span>
+        <div class="step">Real Browser (Chrome/Firefox)</div>
+      </div>
+
+      <h3>3.2 Installation of Selenium WebDriver</h3>
+      <ul>
+        <li><strong>Python:</strong> Install Python &rarr; run <code>pip install selenium</code> (Selenium Manager auto-downloads the browser driver).</li>
+        <li><strong>Java (Maven):</strong> Install JDK + IDE &rarr; add <code>selenium-java</code> in <code>pom.xml</code> &rarr; import <code>WebDriver</code> and <code>ChromeDriver</code>.</li>
+      </ul>
+
+      <h3>3.3 Challenges in Selenium WebDriver</h3>
+      <div class="grid">
+        <div class="card">
+          <span class="badge">Challenge 1</span>
+          <h4>Dynamic Elements</h4>
+          <p>IDs change on reload &rarr; use smart XPath or CSS selectors.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Challenge 2</span>
+          <h4>Synchronization / Waits</h4>
+          <p>Script clicks before page loads &rarr; use Explicit Waits (<code>WebDriverWait</code>).</p>
+        </div>
+        <div class="card">
+          <span class="badge">Challenge 3</span>
+          <h4>Pop-ups, Alerts &amp; Frames</h4>
+          <p>Must switch context using <code>switchTo().alert()</code> or <code>frame()</code>.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Challenge 4</span>
+          <h4>CAPTCHA, OTP &amp; OS Dialogs</h4>
+          <p>WebDriver cannot solve CAPTCHAs or control OS file dialogs &rarr; disable in test env.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="emerging">
+      <h2>4. Testing in Emerging Technologies</h2>
+      <div class="grid">
+        <div class="card">
+          <h4>4.1 Machine Learning (ML) Testing</h4>
+          <p>ML learns from data, so outputs are probabilistic rather than fixed rules.</p>
+          <ul>
+            <li><strong>Data Quality:</strong> Missing values, wrong labels, imbalance.</li>
+            <li><strong>Model Metrics:</strong> Accuracy, Precision, Recall, F1-score.</li>
+            <li><strong>Overfitting:</strong> Works on training data but fails on new data.</li>
+            <li><strong>Bias &amp; Drift:</strong> Check fairness and monitor accuracy drop over time.</li>
+          </ul>
+          <div class="flow">
+            <div class="step">Validate Data</div><span class="arrow">&rarr;</span>
+            <div class="step">Eval Model</div><span class="arrow">&rarr;</span>
+            <div class="step">Bias &amp; Drift</div>
+          </div>
+        </div>
+        <div class="card">
+          <h4>4.2 Blockchain Testing</h4>
+          <p>Decentralized, immutable ledger running Smart Contracts (cannot be patched easily once live).</p>
+          <ul>
+            <li><strong>Smart Contracts:</strong> Unit tests on local testnets (Hardhat/Ganache).</li>
+            <li><strong>Security Audits:</strong> Check Re-entrancy &amp; overflow bugs.</li>
+            <li><strong>Node &amp; Consensus:</strong> Verify nodes sync and agree on blocks.</li>
+            <li><strong>Gas &amp; TPS:</strong> Measure transaction cost and speed.</li>
+          </ul>
+          <div class="flow">
+            <div class="step">Local Chain</div><span class="arrow">&rarr;</span>
+            <div class="step">Security/Gas</div><span class="arrow">&rarr;</span>
+            <div class="step">Testnet &rarr; Mainnet</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-study">
+      <h2>5. Case Study: WebDriver &amp; Emerging Tech</h2>
+      <ul>
+        <li><strong>E-Commerce WebDriver Automation:</strong> Use Page Object Model (<code>LoginPage</code>, <code>ProductPage</code>, <code>CartPage</code>) &rarr; open Chrome &rarr; login &rarr; search <code>"Laptop"</code> &rarr; add to cart &rarr; assert cart count = <code>1</code> &rarr; generate HTML report.</li>
+        <li><strong>AI/ML in Selenium:</strong> Self-healing locators automatically find moved buttons by text/position instead of failing.</li>
+        <li><strong>Blockchain dApp Testing:</strong> Automate Web3 UIs with WebDriver (connect test MetaMask wallet on testnet, sign transaction, verify UI status).</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 4: Regression Testing & Ad Hoc Testing (22CSE72.6)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-light: #eff6ff;
+      --teal: #0f766e;
+      --teal-light: #f0fdfa;
+      --orange: #c2410c;
+      --orange-light: #fff7ed;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #fff;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.4rem; font-size: 1.9rem; }
+    header p { margin: 0; opacity: 0.9; font-size: 1rem; }
+    main {
+      max-width: 1000px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+    .toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .toc strong { margin-right: 0.5rem; color: var(--primary); }
+    .toc a {
+      text-decoration: none;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .toc a:hover { background: #dbeafe; }
+    .infographic {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      margin: 1rem 0 1.5rem;
+      display: block;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 0.5rem;
+      font-size: 1.45rem;
+    }
+    h3 {
+      color: var(--primary);
+      margin: 1.4rem 0 0.5rem;
+      font-size: 1.15rem;
+    }
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0.8rem 0 1rem;
+      padding: 0.9rem;
+      background: #f1f5f9;
+      border-radius: 10px;
+    }
+    .step {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--primary);
+      padding: 0.45rem 0.8rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .arrow {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.8rem 0 1rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.65rem 0.85rem;
+      text-align: left;
+    }
+    th { background: var(--primary-light); color: #0f172a; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 0.8rem;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      background: #fafcff;
+    }
+    .card h4 { margin: 0 0 0.4rem; color: var(--teal); }
+    .badge {
+      display: inline-block;
+      background: var(--orange-light);
+      color: var(--orange);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-bottom: 0.4rem;
+    }
+    ul { padding-left: 1.25rem; margin: 0.4rem 0; }
+    li { margin-bottom: 0.35rem; }
+    .note {
+      background: var(--teal-light);
+      border-left: 4px solid var(--teal);
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      margin: 0.8rem 0;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Module 4: Regression Testing &amp; Ad Hoc Testing</h1>
+    <p>Software Testing (22CSE72.6) &bull; Simple English, Step-by-Step Flows &amp; Infographics</p>
+  </header>
+
+  <main>
+    <nav class="toc">
+      <strong>Jump to:</strong>
+      <a href="#regression">1. Regression Testing</a>
+      <a href="#smoke-sanity">Smoke vs Sanity</a>
+      <a href="#selection">Selection, Trace, Slicing &amp; Minimization</a>
+      <a href="#adhoc">2. Ad Hoc Testing</a>
+      <a href="#case-study">3. E-Commerce Case Study</a>
+    </nav>
+
+    <img class="infographic" src="./infographic_m4_regression.jpg" alt="Module 4 Regression Testing Infographic" />
+
+    <section id="regression">
+      <h2>1. Regression Testing</h2>
+      <p><strong>Simple Meaning:</strong> When developers fix a bug or add a new feature, old working features might accidentally break. <strong>Regression testing</strong> means re-running old test cases after a code change to make sure existing features still work properly.</p>
+
+      <h3>1.1 Regression Test Process (Flow)</h3>
+      <div class="flow">
+        <div class="step">1. Code Change / Fix</div><span class="arrow">&rarr;</span>
+        <div class="step">2. Smoke &amp; Sanity Test</div><span class="arrow">&rarr;</span>
+        <div class="step">3. Select Regression Tests</div><span class="arrow">&rarr;</span>
+        <div class="step">4. Minimize &amp; Prioritize</div><span class="arrow">&rarr;</span>
+        <div class="step">5. Execute Tests</div><span class="arrow">&rarr;</span>
+        <div class="step">6. Report &amp; Release</div>
+      </div>
+      <ul>
+        <li><strong>Detect Change:</strong> Find which files or modules were edited.</li>
+        <li><strong>Health Check:</strong> Run Smoke &amp; Sanity tests so we don't waste time on a broken build.</li>
+        <li><strong>Select &amp; Reduce:</strong> Pick tests related to the change and drop duplicates.</li>
+        <li><strong>Run &amp; Report:</strong> Execute (usually automated) and log any newly introduced bugs.</li>
+      </ul>
+
+      <h3 id="smoke-sanity">1.2 Initial Smoke and Sanity Test</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Smoke Testing</th>
+            <th>Sanity Testing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Goal</strong></td>
+            <td>Check if the <strong>whole build</strong> is stable</td>
+            <td>Check if a <strong>specific bug fix / feature</strong> works</td>
+          </tr>
+          <tr>
+            <td><strong>Depth</strong></td>
+            <td>Broad &amp; Shallow (main flows only)</td>
+            <td>Narrow &amp; Deep (one area thoroughly)</td>
+          </tr>
+          <tr>
+            <td><strong>When</strong></td>
+            <td>On every <strong>new build</strong></td>
+            <td>After <strong>minor changes or bug fixes</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Example</strong></td>
+            <td>App opens, login works, home page loads</td>
+            <td>Fixed "Apply Coupon" button calculates discount correctly</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="flow">
+        <div class="step">New Build</div><span class="arrow">&rarr;</span>
+        <div class="step">Smoke Test (Pass?)</div><span class="arrow">&rarr;</span>
+        <div class="step">Sanity Test on Fix (Pass?)</div><span class="arrow">&rarr;</span>
+        <div class="step">Full Regression Suite</div>
+      </div>
+
+      <h3 id="selection">1.3 Selection, Execution Trace, Dynamic Slicing &amp; Minimization</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>Selection of Regression Tests</h4>
+          <p>Picking only the tests affected by code changes instead of running everything:</p>
+          <ul>
+            <li><strong>Retest-All:</strong> Run 100% of tests (slowest, safest).</li>
+            <li><strong>Selective (RTS):</strong> Run only tests touching modified code.</li>
+            <li><strong>Prioritization:</strong> Run high-risk tests first.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Execution Trace</h4>
+          <p>A log of the exact lines or functions a test executes when it runs.</p>
+          <div class="note">If <code>Test_A</code> runs lines 10&ndash;25 and a developer edits line 15, we only re-run <code>Test_A</code>.</div>
+        </div>
+        <div class="card">
+          <h4>Dynamic Slicing</h4>
+          <p>Finds only the exact statements that <strong>actually affected</strong> a specific variable/output during a particular test run.</p>
+          <p>Much smaller and more accurate than static slicing because it uses real runtime input.</p>
+        </div>
+        <div class="card">
+          <h4>Test Minimization</h4>
+          <p>Removes duplicate/redundant test cases while keeping the <strong>same code coverage</strong>.</p>
+          <p><em>Example:</em> If <code>T3</code> covers everything <code>T1</code> and <code>T2</code> cover, drop <code>T1</code> and <code>T2</code>.</p>
+        </div>
+      </div>
+
+      <h3>1.4 Tools for Regression Testing</h3>
+      <ul>
+        <li><strong>Web UI Automation:</strong> Selenium, Playwright, Cypress</li>
+        <li><strong>Unit &amp; Test Runners:</strong> JUnit (Java), TestNG (Java), PyTest (Python)</li>
+        <li><strong>CI/CD Pipelines:</strong> Jenkins, GitHub Actions, GitLab CI</li>
+      </ul>
+    </section>
+
+    <img class="infographic" src="./infographic_m4_adhoc.jpg" alt="Module 4 Ad Hoc Testing and E-Commerce Case Study Infographic" />
+
+    <section id="adhoc">
+      <h2>2. Ad Hoc Testing</h2>
+      <p><strong>Simple Meaning:</strong> Informal, unscripted testing done <strong>without</strong> pre-written test cases. Testers use creativity, experience, and intuition to break the software.</p>
+
+      <div class="grid">
+        <div class="card">
+          <span class="badge">2 Testers &bull; 1 Screen</span>
+          <h4>2.1 Pair Testing</h4>
+          <p>Two people test together on one computer:</p>
+          <ul>
+            <li><strong>Driver:</strong> Uses keyboard &amp; mouse.</li>
+            <li><strong>Navigator:</strong> Observes, suggests edge cases, takes notes.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">Learn + Design + Test</span>
+          <h4>2.2 Exploratory Testing</h4>
+          <p>Learning the app, designing tests, and executing them at the same time using a time-boxed goal (charter).</p>
+          <p><strong>Flow:</strong> Charter &rarr; Explore &rarr; Edge Cases &rarr; Notes</p>
+        </div>
+        <div class="card">
+          <span class="badge">Short Repeat Cycles</span>
+          <h4>2.3 Iterative Testing</h4>
+          <p>Testing in fast, repeated cycles after each small fix.</p>
+          <p><strong>Flow:</strong> Test &rarr; Bug &rarr; Quick Fix &rarr; Re-test &rarr; Repeat</p>
+        </div>
+        <div class="card">
+          <span class="badge">Quality Check</span>
+          <h4>2.4 Defect Seeding</h4>
+          <p>Intentionally hiding known dummy bugs (<em>S</em>) before testing to measure how good the tests/testers are.</p>
+          <p>If 8 of 10 seeded bugs are found (80%), we can estimate remaining real bugs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-study">
+      <h2>3. Case Study: E-Commerce Website</h2>
+      <p><strong>Scenario:</strong> An online store adds a new <strong>Promo Coupon</strong> feature and fixes a <strong>Cart Quantity</strong> bug.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Phase</th>
+            <th>Testing Type</th>
+            <th>What We Test on the E-Commerce Site</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Step 1</strong></td>
+            <td><strong>Smoke Test</strong></td>
+            <td>Open website, search a product, login, open cart page.</td>
+          </tr>
+          <tr>
+            <td><strong>Step 2</strong></td>
+            <td><strong>Sanity Test</strong></td>
+            <td>Change cart quantity from 1 to 3 and verify total price updates correctly.</td>
+          </tr>
+          <tr>
+            <td><strong>Step 3</strong></td>
+            <td><strong>Regression Test</strong></td>
+            <td>Re-run automated tests for Login, Wishlist, Shipping, and Payment so coupons didn't break checkout.</td>
+          </tr>
+          <tr>
+            <td><strong>Step 4</strong></td>
+            <td><strong>Ad Hoc / Exploratory</strong></td>
+            <td>Try an expired coupon, click browser <strong>Back</strong> during payment, open 2 tabs and delete the item in one tab while paying in the other.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
