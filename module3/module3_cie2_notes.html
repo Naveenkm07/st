@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 3 (CIE-2 Exam Guide): Acceptance & Scalability Testing</title>
+  <style>
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --text: #1e293b;
+      --primary: #0f766e; --primary-light: #f0fdfa;
+      --blue: #1d4ed8; --blue-light: #eff6ff;
+      --coral: #be123c; --coral-light: #fff1f2;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #064e3b, #0f766e); color: #fff; padding: 2rem 1.5rem; text-align: center; }
+    header h1 { margin: 0 0 0.4rem; font-size: 1.85rem; }
+    header p { margin: 0; opacity: 0.9; }
+    main { max-width: 1000px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
+    .infographic { width: 100%; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 14px rgba(15,23,42,0.08); margin-bottom: 1.5rem; display: block; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    h2 { margin-top: 0; color: #0f172a; border-bottom: 2px solid var(--primary-light); padding-bottom: 0.5rem; }
+    h3 { color: var(--primary); margin: 1.2rem 0 0.5rem; }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0.8rem 0 1rem; padding: 0.9rem; background: #f1f5f9; border-radius: 10px; }
+    .step { background: #fff; border: 1px solid #cbd5e1; border-left: 4px solid var(--primary); padding: 0.45rem 0.8rem; border-radius: 8px; font-weight: 600; font-size: 0.92rem; }
+    .arrow { font-weight: 700; color: var(--primary); font-size: 1.1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 0.8rem; }
+    .card { border: 1px solid var(--border); border-radius: 10px; padding: 1rem; background: #fafcff; }
+    .card h4 { margin: 0 0 0.4rem; color: var(--blue); }
+    .pass { background: var(--primary-light); border-left: 4px solid var(--primary); padding: 0.75rem 1rem; border-radius: 8px; margin: 0.6rem 0; }
+    .fail { background: var(--coral-light); border-left: 4px solid var(--coral); padding: 0.75rem 1rem; border-radius: 8px; margin: 0.6rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Module 3 (CIE-2 Exam Guide): Acceptance &amp; Scalability Testing</h1>
+    <p>22CSE72 Software Testing &bull; Q3 &amp; Q10 Exam-Ready Answers</p>
+  </header>
+  <main>
+    <img class="infographic" src="./infographic_m3_acceptance_scalability.jpg" alt="Module 3 Acceptance and Scalability Testing Infographic" />
+
+    <section>
+      <h2>Q3 (5 Marks): Acceptance Testing &amp; Three Criteria Categories</h2>
+      <p><strong>Simple Meaning:</strong> Acceptance Testing is the <strong>final level of testing</strong> done before releasing software to real users. It checks whether the product meets business needs and is ready for delivery (e.g., Alpha, Beta, UAT).</p>
+      <div class="flow">
+        <div class="step">System Test Passed</div><span class="arrow">&rarr;</span>
+        <div class="step">Define Acceptance Criteria</div><span class="arrow">&rarr;</span>
+        <div class="step">Run UAT</div><span class="arrow">&rarr;</span>
+        <div class="step">Customer Sign-Off &amp; Release</div>
+      </div>
+
+      <h3>Three Categories of Acceptance Criteria</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>1. Functional Criteria</h4>
+          <p>Checks <em>what the system does</em> (features, workflows, inputs/outputs).</p>
+          <p><em>Ex:</em> Reset password via email OTP within 30s.</p>
+        </div>
+        <div class="card">
+          <h4>2. Non-Functional Criteria</h4>
+          <p>Checks <em>how well the system performs</em> (speed, security, scalability, usability).</p>
+          <p><em>Ex:</em> Support 300 concurrent users under 2s latency.</p>
+        </div>
+        <div class="card">
+          <h4>3. Business / Compliance Criteria</h4>
+          <p>Checks <em>business rules, legal/regulatory rules, and ROI</em>.</p>
+          <p><em>Ex:</em> Payments must follow PCI-DSS &amp; tax rules.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Q10 (5 Marks): Scalability Testing Scenario &amp; Step-by-Step Flow</h2>
+      <p><strong>Given:</strong> Target Goal = <strong>500 users</strong> | Fails at = <strong>350 users</strong> | Stated Minimum Requirement = <strong>300 users</strong>.</p>
+      <div class="pass"><strong>Vs Minimum Requirement (300 users): PASS</strong> &mdash; System works fine up to 349 users, which exceeds 300.</div>
+      <div class="fail"><strong>Vs Target Scalability Goal (500 users): FAIL</strong> &mdash; System crashes at 350 users, so it cannot scale to 500.</div>
+
+      <h3>Step-by-Step Scalability Testing Process</h3>
+      <div class="flow">
+        <div class="step">1. Baseline (50&ndash;100 Users)</div><span class="arrow">&rarr;</span>
+        <div class="step">2. Ramp Up (200 &rarr; 300 &rarr; 350)</div><span class="arrow">&rarr;</span>
+        <div class="step">3. Find Bottleneck (350)</div><span class="arrow">&rarr;</span>
+        <div class="step">4. Tune &amp; Retest (500+)</div>
+      </div>
+      <ol>
+        <li><strong>Setup &amp; Monitor:</strong> Prepare production-like environment and monitor CPU, RAM, DB connections, and response time.</li>
+        <li><strong>Baseline Test:</strong> Run small load (50&ndash;100 users) to record normal speed.</li>
+        <li><strong>Gradual Ramp-Up:</strong> Increase concurrent users step-by-step (100 &rarr; 200 &rarr; 300 &rarr; 350) using JMeter/Gatling.</li>
+        <li><strong>Analyze Breaking Point (350):</strong> Find why it failed (e.g., DB pool exhausted, CPU 100%, HTTP 503).</li>
+        <li><strong>Optimize &amp; Retest:</strong> Add caching/indexing/horizontal scaling and retest until 500+ users pass.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

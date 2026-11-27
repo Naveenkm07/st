@@ -133,3 +133,40 @@ flowchart TD
 | **2. Fix Check** | **Sanity Test** | Change cart quantity from 1 to 3 and check if total price updates correctly. |
 | **3. Safety Check** | **Regression Test** | Re-run automated tests for Login, Wishlist, Address, Shipping, and Payment so the coupon change didn't break checkout. |
 | **4. Creative Check** | **Ad Hoc / Exploratory** | Apply an expired coupon, click browser **Back** during payment, open 2 tabs and remove the item in one tab while paying in the other. |
+
+
+---
+
+## 4. CIE-2 Exam Quick Q&A (Module 4 Questions)
+
+![CIE-2 Exam Cheat Sheet Infographic](../infographic_cie2_m4_m5_qa.jpg)
+
+### Q1 (10 Marks): Regression Testing Process + Example
+- **Definition:** Re-running existing tests after code changes to ensure old features didn't break.
+- **Flow:** `Code Change` ➔ `Smoke & Sanity Check` ➔ `Select Affected Tests (RTS)` ➔ `Minimize & Prioritize` ➔ `Execute Automated Suite` ➔ `Log Bugs / Release`
+- **Exam Example:** In an **E-Commerce app**, adding a new *Promo Coupon* feature requires re-running Cart, Shipping, and Payment regression tests to confirm checkout still works.
+
+### Q4 (5 Marks): Execution Trace & 4 Key Features
+- **Definition:** An **Execution Trace** is a runtime log that records the exact sequence of lines, functions, branches, and variable values executed when a test case runs.
+- **4 Key Features:**
+  1. **Line / Statement Coverage:** Shows exactly which code lines ran.
+  2. **Function Call Sequence:** Records the order in which methods/functions were called.
+  3. **Variable State Tracking:** Captures variable values at runtime to spot wrong data.
+  4. **Timing & Performance Data:** Measures how long each function took (helps find slow bottlenecks).
+
+### Q5 (5 Marks): Iterative Testing Applied to an Application
+- **How it works:** Instead of waiting until the end, testing happens in **short, repeated cycles** alongside development.
+- **Example (Food Delivery App):**
+  - *Iteration 1:* Build & test Login/Search ➔ Feedback: slow search ➔ Fix indexing.
+  - *Iteration 2:* Build & test Cart/Checkout ➔ Feedback: wrong tax calculation ➔ Fix & re-test.
+  - *Iteration 3:* Build & test Live Tracking ➔ Continuous feedback improves quality at every step.
+
+### Q6 (5 Marks): Ad Hoc Testing Effectiveness & Comparison
+- **Effectiveness:** Great at catching **unexpected, real-world failures** (e.g., double-clicking Pay, pressing Back mid-checkout) that scripted tests miss.
+
+| Feature | Ad Hoc Testing | Structured Testing |
+| :--- | :--- | :--- |
+| **Planning** | Unscripted, no formal test cases | Pre-planned test cases & documentation |
+| **Speed** | Very fast to start | Slower (needs design & setup) |
+| **Repeatability** | Hard to repeat exact steps | 100% repeatable & traceable |
+| **Best For** | Finding weird edge-case bugs quickly | Compliance, regression & full coverage |

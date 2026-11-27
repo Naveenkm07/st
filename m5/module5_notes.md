@@ -163,3 +163,38 @@ A **Blockchain** is a decentralized, immutable (cannot be edited once deployed) 
 ### Part B: Applications in Emerging Technologies
 - **AI/ML in Selenium:** Self-healing locators (if a button's ID changes, ML finds it by text/position instead of failing the test) and visual AI testing.
 - **Blockchain (dApp) Testing:** Using Selenium WebDriver to automate Web3 frontend UIs (connecting test wallets like MetaMask on a testnet, signing transactions, and verifying on-chain UI status).
+
+
+---
+
+## 6. CIE-2 Exam Quick Q&A (Module 5 Questions)
+
+![CIE-2 Exam Cheat Sheet Infographic](../infographic_cie2_m4_m5_qa.jpg)
+
+### Q2 (10 Marks): Selenium WebDriver Architecture & Working Principle
+- **Architecture:** `Test Script (Java/Python)` ➔ `W3C WebDriver Protocol (HTTP/JSON)` ➔ `Browser Driver (ChromeDriver/GeckoDriver)` ➔ `Real Browser (Chrome/Firefox)`
+- **Working Principle (4 Steps):**
+  1. Test script calls a WebDriver command (e.g., `driver.findElement(...).click()`).
+  2. Client library converts it into an **HTTP + JSON** request using W3C WebDriver standard.
+  3. The specific **Browser Driver** acts as a bridge and translates it into native browser actions.
+  4. The real browser executes the action and sends a JSON response (pass/fail/data) back to the script.
+
+### Q7 (5 Marks): Blockchain Testing Tools & How They Help
+1. **Hardhat / Truffle:** Compile, deploy, and run automated unit tests on smart contracts.
+2. **Ganache:** Creates a fast local blockchain testnet with fake ETH to test safely without spending real money.
+3. **MythX / Slither:** Security analysis tools that detect vulnerabilities like **Re-entrancy attacks** and integer overflows.
+4. **Hyperledger Caliper:** Benchmark tool that measures **performance** (Transactions Per Second / TPS and latency).
+
+### Q8 (5 Marks): Selenium Commands & Types of Assertion Commands
+- **Definition:** **Selenium Commands (Selenese)** are instructions given to Selenium to perform actions on a web page (`Command | Target | Value`).
+- **Types of Assertion Commands:**
+  1. **`assert` (Hard Assertion):** Checks a condition; if it fails, **stops** test execution immediately (e.g., `assertText`, `assertTitle`).
+  2. **`verify` (Soft Assertion):** Checks a condition; if it fails, **logs the error and continues** the rest of the test (e.g., `verifyText`, `verifyElementPresent`).
+  3. **`waitFor`:** Pauses execution until a condition becomes true or times out (e.g., `waitForElementPresent`).
+
+### Q9 (5 Marks): Challenges in Testing Machine Learning (ML) Models
+1. **Data Quality:** Missing values, noisy data, duplicates, or wrong labels ruin model learning.
+2. **Model Accuracy:** Models are probabilistic (not 100% deterministic), making pass/fail thresholds harder to define.
+3. **Bias & Fairness:** Unbalanced training data causes unfair predictions for certain groups.
+4. **Overfitting:** Model memorizes training data and fails on real-world unseen data.
+5. **Model Interpretability:** Complex models ("black boxes" like Deep Neural Networks) make it hard to explain *why* a prediction was made or how to debug a wrong output.

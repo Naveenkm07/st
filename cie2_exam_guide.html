@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>22CSE72 Software Testing — CIE-2 Complete Exam Guide</title>
+  <style>
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --text: #1e293b;
+      --primary: #1e3a8a; --primary-light: #eff6ff;
+      --teal: #0f766e; --teal-light: #f0fdfa;
+      --purple: #6d28d9; --purple-light: #f5f3ff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0f172a, #1e3a8a, #5b21b6); color: #fff; padding: 2rem 1.5rem; text-align: center; }
+    header h1 { margin: 0 0 0.4rem; font-size: 1.9rem; }
+    header p { margin: 0; opacity: 0.92; }
+    main { max-width: 1050px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
+    .infographic { width: 100%; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 14px rgba(15,23,42,0.08); margin-bottom: 1.25rem; display: block; }
+    .qcard { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.3rem 1.5rem; margin-bottom: 1.2rem; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+    .qhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.6rem; border-bottom: 1px solid var(--border); padding-bottom: 0.45rem; }
+    .qhead h3 { margin: 0; color: var(--primary); font-size: 1.15rem; }
+    .tag { font-size: 0.8rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--primary-light); color: var(--primary); }
+    .mod3 { background: var(--teal-light); color: var(--teal); }
+    .mod5 { background: var(--purple-light); color: var(--purple); }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0.6rem 0; padding: 0.75rem; background: #f1f5f9; border-radius: 10px; font-size: 0.9rem; font-weight: 600; }
+    .step { background: #fff; border: 1px solid #cbd5e1; border-left: 4px solid var(--primary); padding: 0.35rem 0.7rem; border-radius: 6px; }
+    .arrow { color: var(--primary); font-weight: 700; }
+    ul { margin: 0.4rem 0; padding-left: 1.25rem; }
+    code { background: #f1f5f9; padding: 0.1rem 0.35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>22CSE72 Software Testing &mdash; CIE-2 Complete Exam Guide</h1>
+    <p>All 10 Questions (Modules 3, 4 &amp; 5) &bull; Simple English, Flows &amp; Infographics</p>
+  </header>
+  <main>
+    <img class="infographic" src="./module3/infographic_m3_acceptance_scalability.jpg" alt="Module 3 Acceptance and Scalability Infographic" />
+    <img class="infographic" src="./infographic_cie2_m4_m5_qa.jpg" alt="CIE-2 Module 4 and 5 Cheat Sheet Infographic" />
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q1 (10M): Regression Testing Process + Example</h3><span class="tag">Module 4 &bull; Part A</span></div>
+      <p>Re-running old tests after code changes to verify existing features still work.</p>
+      <div class="flow"><div class="step">Code Change</div><span class="arrow">&rarr;</span><div class="step">Smoke &amp; Sanity</div><span class="arrow">&rarr;</span><div class="step">Select Tests</div><span class="arrow">&rarr;</span><div class="step">Minimize</div><span class="arrow">&rarr;</span><div class="step">Execute &amp; Report</div></div>
+      <p><strong>Example:</strong> Adding a Promo Coupon on an E-Commerce site requires re-testing Cart, Shipping &amp; Payment.</p>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q2 (10M): Selenium WebDriver Architecture &amp; Working Principle</h3><span class="tag mod5">Module 5 &bull; Part A</span></div>
+      <div class="flow"><div class="step">Test Script (Java/Python)</div><span class="arrow">&rarr;</span><div class="step">W3C Protocol (HTTP/JSON)</div><span class="arrow">&rarr;</span><div class="step">Browser Driver</div><span class="arrow">&rarr;</span><div class="step">Real Browser</div></div>
+      <p>Script sends API call &rarr; converted to W3C JSON over HTTP &rarr; Browser Driver executes native browser action &rarr; JSON response returned.</p>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q3 (5M): Acceptance Testing &amp; 3 Criteria Categories</h3><span class="tag mod3">Module 3 &bull; Part A</span></div>
+      <p>Final testing before release (Alpha, Beta, UAT) to confirm readiness.</p>
+      <ul>
+        <li><strong>Functional Criteria:</strong> Features &amp; user workflows.</li>
+        <li><strong>Non-Functional Criteria:</strong> Speed, security, scalability.</li>
+        <li><strong>Business / Compliance Criteria:</strong> Business rules, PCI-DSS, tax laws.</li>
+      </ul>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q4 (5M): Execution Trace &amp; 4 Key Features</h3><span class="tag">Module 4 &bull; Part B</span></div>
+      <p>Runtime log of exact lines, functions, and variable states executed during a test.</p>
+      <ul><li>Line/Statement Coverage</li><li>Function Call Sequence</li><li>Variable State Tracking</li><li>Timing &amp; Performance Data</li></ul>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q5 (5M): Iterative Testing Process + Continuous Feedback</h3><span class="tag">Module 4 &bull; Part B</span></div>
+      <div class="flow"><div class="step">Build Small Feature</div><span class="arrow">&rarr;</span><div class="step">Test</div><span class="arrow">&rarr;</span><div class="step">Feedback</div><span class="arrow">&rarr;</span><div class="step">Fix</div><span class="arrow">&rarr;</span><div class="step">Next Iteration</div></div>
+      <p><strong>Example (Food App):</strong> Iter 1 Login/Search &rarr; Iter 2 Cart/Tax &rarr; Iter 3 Live Tracking.</p>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q6 (5M): Ad Hoc Testing Effectiveness &amp; Comparison</h3><span class="tag">Module 4 &bull; Part B</span></div>
+      <p>Catches unexpected real-world bugs (e.g., Back button mid-payment) missed by scripts.</p>
+      <ul><li><strong>Ad Hoc:</strong> Unscripted, fast, creative, hard to repeat.</li><li><strong>Structured:</strong> Planned, documented, repeatable, best for regression.</li></ul>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q7 (5M): Blockchain Testing Tools &amp; Features</h3><span class="tag mod5">Module 5 &bull; Part B</span></div>
+      <ul>
+        <li><strong>Hardhat / Truffle:</strong> Smart contract unit tests.</li>
+        <li><strong>Ganache:</strong> Local testnet (safe, no real ETH).</li>
+        <li><strong>MythX / Slither:</strong> Security audits (Re-entrancy, overflow).</li>
+        <li><strong>Hyperledger Caliper:</strong> TPS &amp; latency benchmarks.</li>
+      </ul>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q8 (5M): Selenium Commands &amp; Assertion Types</h3><span class="tag mod5">Module 5 &bull; Part B</span></div>
+      <p>Instructions (<code>Command | Target | Value</code>) in Selenese.</p>
+      <ul><li><code>assert...</code> (Hard): Stops test on fail.</li><li><code>verify...</code> (Soft): Logs fail &amp; continues.</li><li><code>waitFor...</code>: Waits until condition is true.</li></ul>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q9 (5M): ML Model Testing Challenges</h3><span class="tag mod5">Module 5 &bull; Part B</span></div>
+      <ul><li>Data Quality (missing/wrong labels)</li><li>Model Accuracy (probabilistic outputs)</li><li>Bias &amp; Fairness</li><li>Overfitting (fails on unseen data)</li><li>Model Interpretability (black-box debugging)</li></ul>
+    </div>
+
+    <div class="qcard">
+      <div class="qhead"><h3>Q10 (5M): Scalability Testing Scenario (300 vs 350 vs 500 Users)</h3><span class="tag mod3">Module 3 &bull; Part B</span></div>
+      <p><strong>Result:</strong> <strong>PASS</strong> vs minimum requirement (300 users), but <strong>FAIL</strong> vs target goal (500 users) at 350 users.</p>
+      <div class="flow"><div class="step">1. Baseline (50&ndash;100)</div><span class="arrow">&rarr;</span><div class="step">2. Ramp Up (200&rarr;300&rarr;350)</div><span class="arrow">&rarr;</span><div class="step">3. Find Bottleneck</div><span class="arrow">&rarr;</span><div class="step">4. Tune &amp; Retest (500+)</div></div>
+    </div>
+  </main>
+</body>
+</html>
