@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>90-Minute Master Exam Prep | Software Testing Lab (22CSL72)</title>
+<style>
+  :root {
+    --bg: #070a13;
+    --card-bg: #0f172a;
+    --card-inner: #1e293b;
+    --border: #334155;
+    --primary: #38bdf8;
+    --primary-glow: rgba(56, 189, 248, 0.2);
+    --secondary: #818cf8;
+    --accent: #c084fc;
+    --success: #4ade80;
+    --warning: #fbbf24;
+    --danger: #f87171;
+    --text: #f8fafc;
+    --text-muted: #94a3b8;
+    --code-bg: #030712;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 15px 25px 80px 25px;
+  }
+  .container { max-width: 1250px; margin: 0 auto; }
+  
+  /* Sticky Study Timer Bar */
+  .timer-banner {
+    background: linear-gradient(90deg, #1e1b4b 0%, #0f172a 50%, #172554 100%);
+    border: 1px solid #4338ca;
+    border-radius: 12px;
+    padding: 14px 20px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 4px 20px rgba(67, 56, 202, 0.25);
+  }
+  .timer-title { font-size: 1.1rem; font-weight: 800; color: #a5b4fc; display: flex; align-items: center; gap: 8px; }
+  .schedule-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip {
+    padding: 4px 10px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+  .chip.active { border-color: var(--primary); color: var(--primary); background: rgba(56, 189, 248, 0.1); }
+
+  /* Hero */
+  .hero {
+    background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 100%);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .hero h1 { font-size: 2.3rem; color: var(--primary); font-weight: 900; letter-spacing: -0.5px; margin-bottom: 10px; }
+  .hero p { color: var(--text-muted); font-size: 1.1rem; max-width: 850px; margin: 0 auto; }
+  .badge-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+  .badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .badge-cyan { background: rgba(56, 189, 248, 0.15); color: var(--primary); border: 1px solid var(--primary); }
+  .badge-purple { background: rgba(192, 132, 252, 0.15); color: var(--accent); border: 1px solid var(--accent); }
+  .badge-green { background: rgba(74, 222, 128, 0.15); color: var(--success); border: 1px solid var(--success); }
+
+  /* Sticky Navigation */
+  .nav-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    position: sticky;
+    top: 10px;
+    z-index: 999;
+    background: rgba(15, 23, 42, 0.95);
+    padding: 10px 14px;
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  }
+  .nav-btn {
+    padding: 8px 14px;
+    background: var(--card-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: all 0.2s ease;
+  }
+  .nav-btn:hover {
+    background: var(--primary);
+    color: #070a13;
+    border-color: var(--primary);
+    transform: translateY(-2px);
+  }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 15px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .exp-num { font-size: 1.6rem; font-weight: 800; color: var(--primary); }
+  .exp-tag {
+    font-size: 0.82rem;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    background: rgba(192, 132, 252, 0.15);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+  }
+
+  /* Sections */
+  .write-box {
+    background: rgba(251, 191, 36, 0.05);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 18px 0;
+  }
+  .write-box h3 { color: var(--warning); font-size: 1.1rem; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .write-box ul, .write-box ol { margin-left: 22px; font-size: 0.95rem; }
+  .write-box li { margin-bottom: 6px; }
+
+  .code-container {
+    position: relative;
+    margin: 18px 0;
+  }
+  .code-label {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-family: monospace;
+    background: rgba(255,255,255,0.05);
+    padding: 3px 8px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+  }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 20px;
+    overflow-x: auto;
+    font-family: "Fira Code", Consolas, Monaco, monospace;
+    font-size: 0.9rem;
+    color: #e2e8f0;
+    line-height: 1.6;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  th { background: #030712; color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.82rem; letter-spacing: 0.5px; }
+  tr:nth-child(even) { background: rgba(255, 255, 255, 0.015); }
+  tr:hover { background: rgba(56, 189, 248, 0.04); }
+  
+  .code-hl {
+    font-family: monospace;
+    color: var(--primary);
+    background: #030712;
+    padding: 3px 7px;
+    border-radius: 4px;
+    font-size: 0.88rem;
+    display: inline-block;
+  }
+  .html-hl {
+    font-family: monospace;
+    color: #f472b6;
+    background: #030712;
+    padding: 3px 7px;
+    border-radius: 4px;
+    font-size: 0.88rem;
+    display: inline-block;
+  }
+
+  /* Viva Card */
+  .viva-card {
+    background: rgba(74, 222, 128, 0.05);
+    border-left: 4px solid var(--success);
+    border-radius: 0 10px 10px 0;
+    padding: 20px;
+    margin-top: 22px;
+  }
+  .viva-card h4 { color: var(--success); margin-bottom: 12px; font-size: 1.05rem; }
+  .qa { margin-bottom: 12px; font-size: 0.93rem; }
+  .qa .q { font-weight: 700; color: #f1f5f9; }
+  .qa .a { color: #94a3b8; margin-top: 3px; line-height: 1.5; }
+
+  /* Concept Summary Box */
+  .concept-box {
+    background: rgba(129, 140, 248, 0.06);
+    border: 1px solid rgba(129, 140, 248, 0.3);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 15px 0;
+  }
+  .concept-box h4 { color: var(--secondary); margin-bottom: 6px; font-size: 1rem; }
+  .concept-box p { font-size: 0.92rem; color: #cbd5e1; }
+
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    padding-top: 30px;
+    border-top: 1px solid var(--border);
+    margin-top: 50px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- STUDY TIMER BAR -->
+  <div class="timer-banner">
+    <div class="timer-title">⏱️ 90-Minute Exam Preparation Plan</div>
+    <div class="schedule-chips">
+      <span class="chip active">00-15m: Core Concepts &amp; Run Steps</span>
+      <span class="chip">15-30m: Exp 7 &amp; Exp 8</span>
+      <span class="chip">30-45m: Exp 9</span>
+      <span class="chip">45-60m: Exp 10</span>
+      <span class="chip">60-75m: Exp 11</span>
+      <span class="chip">75-90m: Exp 12 &amp; Viva Q&amp;A</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Software Testing Lab (22CSL72) &bull; Exam Master Guide</h1>
+    <p>Complete Exhaustive Line-by-Line Explanation, HTML Form Architecture, Code Walkthrough, and Viva Answers for Experiments 7 to 12.</p>
+    <div class="badge-row">
+      <span class="badge badge-cyan">Syllabus: Exp 7 - 12</span>
+      <span class="badge badge-purple">Selenium 4 + Java 26</span>
+      <span class="badge badge-green">Zero-Error Tested in Eclipse</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <div class="nav-strip">
+    <a href="#quick-run" class="nav-btn">⚡ Run in Eclipse</a>
+    <a href="#html-guide" class="nav-btn">🌐 HTML Files Breakdown</a>
+    <a href="#exp7" class="nav-btn">Exp 7: Selenium IDE</a>
+    <a href="#exp8" class="nav-btn">Exp 8: Login Test</a>
+    <a href="#exp9" class="nav-btn">Exp 9: Count Elements</a>
+    <a href="#exp10" class="nav-btn">Exp 10: Checkpoints</a>
+    <a href="#exp11" class="nav-btn">Exp 11: Multi-Select</a>
+    <a href="#exp12" class="nav-btn">Exp 12: Synchronization</a>
+  </div>
+
+  <!-- ============================================================== -->
+  <!-- UNIVERSAL RUN STEPS IN ECLIPSE -->
+  <!-- ============================================================== -->
+  <section id="quick-run" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">⚡ How to Run Any Experiment in Eclipse (4 Clicks)</h2>
+      <span class="exp-tag">Lab Practical Guide</span>
+    </div>
+    <div class="write-box">
+      <h3>Exact Procedure to Execute During Exam:</h3>
+      <ol>
+        <li>Open <strong>Eclipse IDE</strong>.</li>
+        <li>In the <strong>Package Explorer</strong> (left sidebar), expand <strong><code>ST_LAB</code></strong> &rarr; <strong><code>src</code></strong>.</li>
+        <li>Double-click the Java file for your assigned experiment:
+          <ul>
+            <li><strong>Exp 8:</strong> <code>LoginTest.java</code></li>
+            <li><strong>Exp 9:</strong> <code>CountElements.java</code></li>
+            <li><strong>Exp 10:</strong> <code>URLTitleCheckpoint.java</code></li>
+            <li><strong>Exp 11:</strong> <code>MultiSelectDropdown.java</code></li>
+            <li><strong>Exp 12:</strong> <code>SynchronizationDemo.java</code></li>
+          </ul>
+        </li>
+        <li><strong>Run it:</strong> Right-click anywhere inside the code editor &rarr; <strong>Run As</strong> &rarr; <strong>1 Java Application</strong> (or press <kbd>Ctrl + F11</kbd>).
+          <br><em>&rarr; Result: Google Chrome will automatically launch, maximize, execute all automation actions, and output results in the Eclipse Console tab at the bottom!</em>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- COMPREHENSIVE HTML FILES BREAKDOWN -->
+  <!-- ============================================================== -->
+  <section id="html-guide" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">🌐 Complete HTML Files Architecture (Line-by-Line)</h2>
+      <span class="exp-tag">HTML Testing Pages</span>
+    </div>
+    <p>Experiments 8, 11, and 12 interact with local HTML web pages. Understanding every HTML tag is essential for explaining locator strategies in your write-up and viva.</p>
+
+    <!-- 1. login.html -->
+    <div class="concept-box" style="margin-top:20px;">
+      <h4>1. login.html (Target page for Experiment 8)</h4>
+      <p>A simple form designed to test authentication input and submission.</p>
+    </div>
+    <div class="code-container">
+      <span class="code-label">HTML Code</span>
+      <pre>&lt;form action="loginSuccess.html"&gt;
+  &lt;label&gt;&lt;b&gt;Username&lt;/b&gt;&lt;/label&gt;
+  &lt;input name="username" type="text" required&gt;
+  &lt;br/&gt;
+  &lt;label&gt;&lt;b&gt;Password&lt;/b&gt;&lt;/label&gt;
+  &lt;input name="password" type="password" required&gt;
+  &lt;br/&gt;
+  &lt;button name="submit" type="submit"&gt;Login&lt;/button&gt;
+&lt;/form&gt;</pre>
+    </div>
+    <table>
+      <thead>
+        <tr><th>HTML Tag / Attribute</th><th>Why it is Used</th><th>How Selenium Targets it in Java</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="html-hl">&lt;form action="loginSuccess.html"&gt;</span></td>
+          <td>Defines an HTML form container. The <code>action</code> attribute dictates that upon submission, browser redirects to <code>loginSuccess.html</code>.</td>
+          <td>Triggered when the submit button inside the form is clicked.</td>
+        </tr>
+        <tr>
+          <td><span class="html-hl">&lt;input name="username" type="text"&gt;</span></td>
+          <td>Single-line text input field for the user to type username.</td>
+          <td><code>driver.findElement(By.name("username"))</code></td>
+        </tr>
+        <tr>
+          <td><span class="html-hl">&lt;input name="password" type="password"&gt;</span></td>
+          <td>Masked input field hiding typed characters for security.</td>
+          <td><code>driver.findElement(By.name("password"))</code></td>
+        </tr>
+        <tr>
+          <td><span class="html-hl">&lt;button name="submit" type="submit"&gt;</span></td>
+          <td>Triggers form validation and submits values as URL parameters.</td>
+          <td><code>driver.findElement(By.name("submit")).click()</code></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 2. loginSuccess.html -->
+    <div class="concept-box">
+      <h4>2. loginSuccess.html (Destination page for Experiment 8)</h4>
+      <p>Confirmation page proving that form submission was successfully completed.</p>
+    </div>
+    <div class="code-container">
+      <span class="code-label">HTML Code</span>
+      <pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+  &lt;h1&gt;Login Successful!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    </div>
+    <table>
+      <thead>
+        <tr><th>HTML Tag</th><th>Explanation</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="html-hl">&lt;h1&gt;Login Successful!&lt;/h1&gt;</span></td>
+          <td>Top-level heading displaying confirmation text. Selenium tests can assert text equality via <code>driver.findElement(By.tagName("h1")).getText()</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 3. multiselect.html -->
+    <div class="concept-box">
+      <h4>3. multiselect.html (Target page for Experiment 11)</h4>
+      <p>Contains a multi-select dropdown list with 5 department options.</p>
+    </div>
+    <div class="code-container">
+      <span class="code-label">HTML Code</span>
+      <pre>&lt;label&gt;Select Departments:&lt;/label&gt;
+&lt;select id="depts" name="depts" multiple size="5"&gt;
+  &lt;option value="1"&gt;CSE&lt;/option&gt;
+  &lt;option value="2"&gt;ISE&lt;/option&gt;
+  &lt;option value="3"&gt;ECE&lt;/option&gt;
+  &lt;option value="4"&gt;MECH&lt;/option&gt;
+  &lt;option value="5"&gt;CIVIL&lt;/option&gt;
+&lt;/select&gt;</pre>
+    </div>
+    <table>
+      <thead>
+        <tr><th>HTML Tag / Attribute</th><th>Why it is Used</th><th>Selenium Automation Impact</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="html-hl">&lt;select id="depts" ...&gt;</span></td>
+          <td>Standard HTML dropdown menu element.</td>
+          <td>Located using <code>By.id("depts")</code> and passed to <code>new Select(element)</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="html-hl">multiple</span></td>
+          <td><strong>Crucial attribute:</strong> Enables selecting more than one option simultaneously (by holding Ctrl/Shift in browser).</td>
+          <td>Allows <code>select.isMultiple()</code> to return <code>true</code> and permits calling <code>deselectAll()</code> without exceptions.</td>
+        </tr>
+        <tr>
+          <td><span class="html-hl">size="5"</span></td>
+          <td>Renders 5 rows visible at the same time in the browser UI without needing to expand a dropdown popup.</td>
+          <td>Ensures all options are visible for immediate clicking.</td>
+        </tr>
+        <tr>
+          <td><span class="html-hl">&lt;option value="3"&gt;ECE&lt;/option&gt;</span></td>
+          <td>Individual option. <code>value="3"</code> is internal data; <code>ECE</code> is the visible text.</td>
+          <td>Targeted via <code>selectByValue("3")</code> or <code>selectByVisibleText("ECE")</code> or <code>selectByIndex(2)</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 4. sample.html -->
+    <div class="concept-box">
+      <h4>4. sample.html (Target page for Experiment 12)</h4>
+      <p>Minimal web page designed to demonstrate synchronizing dynamic DOM lookups.</p>
+    </div>
+    <div class="code-container">
+      <span class="code-label">HTML Code</span>
+      <pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+  &lt;h1 id="welcome"&gt;Welcome&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    </div>
+    <table>
+      <thead>
+        <tr><th>HTML Tag / Attribute</th><th>Explanation</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="html-hl">&lt;h1 id="welcome"&gt;Welcome&lt;/h1&gt;</span></td>
+          <td>Heading element with an explicit ID <code>welcome</code>. Used by test scripts to verify successful element lookup and wait resolution.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- EXPERIMENT 7 -->
+  <!-- ============================================================== -->
+  <section id="exp7" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">Experiment 7: Designing Test Cases using Selenium IDE</h2>
+      <span class="exp-tag">Page 40-43 in Lab Manual &bull; Record &amp; Playback</span>
+    </div>
+
+    <div class="write-box">
+      <h3>📝 What to Write in Your Exam Answer Sheet:</h3>
+      <ul>
+        <li><strong>Aim:</strong> To design, record, and execute automated test cases on a web application (Google Search) using the Selenium IDE browser extension.</li>
+        <li><strong>Apparatus / Tools:</strong> Google Chrome browser, Selenium IDE extension.</li>
+        <li><strong>Procedure:</strong>
+          <ol>
+            <li>Launch Chrome and open the <strong>Selenium IDE</strong> extension.</li>
+            <li>Select <em>"Record a new test in a new project"</em>.</li>
+            <li>Provide project name (e.g., <code>NHCE_Search</code>) and base URL: <code>https://www.google.com</code>.</li>
+            <li>Click <strong>Start Recording</strong>. Type <code>"nhce cse"</code> in the Google search bar and press <kbd>Enter</kbd>.</li>
+            <li>Click on the intended link on the search result page.</li>
+            <li>Switch to the Selenium IDE window and click <strong>Stop Recording</strong>. Save the test as <code>SearchTest</code>.</li>
+            <li>Click the <strong>Play (▶)</strong> button to playback and observe automated test execution.</li>
+          </ol>
+        </li>
+      </ul>
+    </div>
+
+    <h3 style="color:var(--primary); margin: 15px 0 8px 0;">Selenium IDE Command Table (Write this table in answer sheet):</h3>
+    <table>
+      <thead>
+        <tr><th>Command</th><th>Target Locator</th><th>Value</th><th>Technical Explanation</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="code-hl">open</span></td>
+          <td><code>/</code></td>
+          <td>-</td>
+          <td>Navigates the browser to the root relative URL of the project base URL (<code>https://www.google.com</code>).</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">setWindowSize</span></td>
+          <td><code>1280x800</code></td>
+          <td>-</td>
+          <td>Resizes the browser window to uniform dimensions (1280px width, 800px height) for consistent rendering.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">type</span></td>
+          <td><code>name=q</code></td>
+          <td>nhce cse</td>
+          <td>Locates Google's search <code>&lt;textarea&gt;</code> or <code>&lt;input&gt;</code> element having <code>name="q"</code> and fills in query string.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">sendKeys</span></td>
+          <td><code>name=q</code></td>
+          <td>${KEY_ENTER}</td>
+          <td>Simulates pressing the physical Enter keyboard key to trigger search submission.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">click</span></td>
+          <td><code>xpath=//h3[contains(text(),'New Horizon')]</code></td>
+          <td>-</td>
+          <td>Uses XPath locator to locate and click the title heading of the search result.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="viva-card">
+      <h4>🎯 High-Frequency Viva Questions:</h4>
+      <div class="qa"><div class="q">Q1: What is Selenium IDE?</div><div class="a">Ans: Selenium IDE (Integrated Development Environment) is a browser extension (Chrome/Firefox) designed for quick record-and-playback test automation without writing code.</div></div>
+      <div class="qa"><div class="q">Q2: Can we export Selenium IDE tests to programming languages?</div><div class="a">Ans: Yes! In Selenium IDE, right-click any test &rarr; select <strong>Export</strong> &rarr; choose <strong>Java JUnit</strong> or Python to convert the recording into a runnable WebDriver script.</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- EXPERIMENT 8 -->
+  <!-- ============================================================== -->
+  <section id="exp8" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">Experiment 8: Automated Selenium Script for Login Page</h2>
+      <span class="exp-tag">Page 44-45 in Lab Manual &bull; File: LoginTest.java</span>
+    </div>
+
+    <div class="write-box">
+      <h3>📝 What to Write in Your Exam Answer Sheet:</h3>
+      <ul>
+        <li><strong>Aim:</strong> To write an automated Selenium script in Java to automate login functionality of a web page using Selenium WebDriver.</li>
+        <li><strong>Prerequisites:</strong> Java JDK, Selenium Server Standalone JAR, ChromeDriver, and target HTML files (<code>login.html</code>, <code>loginSuccess.html</code>).</li>
+      </ul>
+    </div>
+
+    <div class="code-container">
+      <span class="code-label">Complete Program: LoginTest.java</span>
+      <pre>import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class LoginTest {
+
+    public static void main(String[] args) {
+
+        // Step 1: Initialize ChromeDriver instance
+        // Selenium 4 automatically resolves and manages matching driver binaries
+        ChromeDriver driver = new ChromeDriver();
+
+        // Step 2: Maximize browser window
+        driver.manage().window().maximize();
+
+        // Step 3: Navigate to local login HTML page
+        driver.get("file:///N:/6 th sem/st/stlab/8/login.html");
+
+        // Step 4: Enter username into input field
+        driver.findElement(By.name("username")).sendKeys("rahulmd");
+
+        // Step 5: Enter password into input field
+        driver.findElement(By.name("password")).sendKeys("12345");
+
+        // Step 6: Click submit button to submit credentials
+        driver.findElement(By.name("submit")).click();
+
+        // Optional: driver.quit();
+    }
+}</pre>
+    </div>
+
+    <h3 style="color:var(--primary); margin: 15px 0 8px 0;">Exhaustive Line-by-Line Technical Explanation:</h3>
+    <table>
+      <thead>
+        <tr><th>Java Statement</th><th>Detailed Technical Working</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="code-hl">import org.openqa.selenium.By;</span></td>
+          <td>Imports the <code>By</code> locator class which defines locator mechanisms like <code>By.id</code>, <code>By.name</code>, <code>By.xpath</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">import org.openqa.selenium.chrome.ChromeDriver;</span></td>
+          <td>Imports the Chrome browser driver implementation class extending <code>RemoteWebDriver</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">ChromeDriver driver = new ChromeDriver();</span></td>
+          <td>Spawns a new Chrome process, opens a fresh browser profile, and binds an HTTP port for Selenium JSON commands.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">driver.manage().window().maximize();</span></td>
+          <td>Invokes the browser window manager to scale the Chrome window to full screen, preventing hidden-element visibility errors.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">driver.get("file:///...");</span></td>
+          <td>Sends navigation command to open the specified URL or file path. Blocks execution until DOM <code>document.readyState</code> is <code>"complete"</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">driver.findElement(By.name("username")).sendKeys("rahulmd");</span></td>
+          <td>Finds the DOM element where <code>name="username"</code> and injects keystrokes <code>"rahulmd"</code> into the text box.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">driver.findElement(By.name("password")).sendKeys("12345");</span></td>
+          <td>Finds the password field by name and sets its value to <code>"12345"</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">driver.findElement(By.name("submit")).click();</span></td>
+          <td>Finds the submit button and emits a JavaScript click event, causing form submission and navigation to <code>loginSuccess.html</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="viva-card">
+      <h4>🎯 High-Frequency Viva Questions:</h4>
+      <div class="qa"><div class="q">Q1: What does findElement() return?</div><div class="a">Ans: It returns a <code>WebElement</code> object representing the first matching element in the DOM. If no match is found, it throws <code>NoSuchElementException</code>.</div></div>
+      <div class="qa"><div class="q">Q2: What is the function of sendKeys()?</div><div class="a">Ans: It simulates realistic keystroke typing into editable fields such as <code>&lt;input type="text"&gt;</code> or <code>&lt;textarea&gt;</code>.</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- EXPERIMENT 9 -->
+  <!-- ============================================================== -->
+  <section id="exp9" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">Experiment 9: List Total Number of Objects on a Web Page</h2>
+      <span class="exp-tag">Page 46-47 in Lab Manual &bull; File: CountElements.java</span>
+    </div>
+
+    <div class="write-box">
+      <h3>📝 What to Write in Your Exam Answer Sheet:</h3>
+      <ul>
+        <li><strong>Aim:</strong> To write a Selenium test program to count and display the total number of hyperlink objects (<code>&lt;a&gt;</code> tags) on a web page and print their label text.</li>
+        <li><strong>Key Concept:</strong> Using <code>driver.findElements(By.xpath("//a"))</code> to return a <code>java.util.List&lt;WebElement&gt;</code>.</li>
+      </ul>
+    </div>
+
+    <div class="code-container">
+      <span class="code-label">Complete Program: CountElements.java</span>
+      <pre>import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import java.util.List;
+
+public class CountElements {
+
+    public static void main(String[] args) {
+
+        // Step 1: Create ChromeDriver instance
+        ChromeDriver driver = new ChromeDriver();
+
+        // Step 2: Maximize browser window
+        driver.manage().window().maximize();
+
+        // Step 3: Navigate to target website
+        driver.get("https://www.msn.com");
+
+        // Step 4: Find all link elements (<a> tags) on the page using relative XPath
+        List&lt;WebElement&gt; linksList = driver.findElements(By.xpath("//a"));
+
+        // Step 5: Count total number of links
+        int linkCount = linksList.size();
+        System.out.println("Total Number of Links on the Page = " + linkCount);
+
+        // Step 6: Iterate through the list and print text of visible links
+        for (WebElement link : linksList) {
+            String text = link.getText();
+            if (!text.isEmpty()) {
+                System.out.println("Link Text: " + text);
+            }
+        }
+
+        // Step 7: Close browser and kill driver process
+        driver.quit();
+    }
+}</pre>
+    </div>
+
+    <h3 style="color:var(--primary); margin: 15px 0 8px 0;">Exhaustive Line-by-Line Technical Explanation:</h3>
+    <table>
+      <thead>
+        <tr><th>Java Statement</th><th>Detailed Technical Working</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="code-hl">import java.util.List;</span></td>
+          <td>Imports Java's ordered collection interface required to store multiple <code>WebElement</code> objects.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">List&lt;WebElement&gt; linksList = driver.findElements(By.xpath("//a"));</span></td>
+          <td>Executes relative XPath query <code>//a</code> across all nodes in the HTML DOM. Collects all matching anchor tags into a List. If no links are found, returns an empty list (never throws an exception).</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">int linkCount = linksList.size();</span></td>
+          <td>Calls the <code>size()</code> method of the List to count total WebElements retrieved.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">for (WebElement link : linksList)</span></td>
+          <td>Enhanced for-each loop iterating through every single <code>WebElement</code> in the collection.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">String text = link.getText();</span></td>
+          <td>Retrieves the visible, un-hidden text enclosed between <code>&lt;a&gt;</code> and <code>&lt;/a&gt;</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">if (!text.isEmpty())</span></td>
+          <td>Filters out image-only links or hidden whitespace anchor tags to print only readable link text.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">driver.quit();</span></td>
+          <td>Closes all open browser tabs/windows and terminates the ChromeDriver process cleanly.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="viva-card">
+      <h4>🎯 High-Frequency Viva Questions:</h4>
+      <div class="qa"><div class="q">Q1: Difference between findElement() and findElements()?</div><div class="a">Ans: 
+        <br>&bull; <code>findElement()</code>: Returns a single <code>WebElement</code>. Throws <code>NoSuchElementException</code> if element is absent.
+        <br>&bull; <code>findElements()</code>: Returns <code>List&lt;WebElement&gt;</code>. Returns empty list if element is absent (no exception).
+      </div></div>
+      <div class="qa"><div class="q">Q2: Difference between driver.close() and driver.quit()?</div><div class="a">Ans: <code>driver.close()</code> closes only the currently focused browser window. <code>driver.quit()</code> closes all open windows and kills the entire driver daemon process.</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- EXPERIMENT 10 -->
+  <!-- ============================================================== -->
+  <section id="exp10" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">Experiment 10: URL and Title Checkpoint</h2>
+      <span class="exp-tag">Page 48-50 in Lab Manual &bull; File: URLTitleCheckpoint.java</span>
+    </div>
+
+    <div class="write-box">
+      <h3>📝 What to Write in Your Exam Answer Sheet:</h3>
+      <ul>
+        <li><strong>Aim:</strong> To write a Selenium Java test program demonstrating URL Checkpoint and Title Checkpoint to verify navigation accuracy.</li>
+        <li><strong>Checkpoints Defined:</strong>
+          <br>1. <strong>URL Checkpoint:</strong> Fetch runtime URL using <code>driver.getCurrentUrl()</code> and verify against expected URL.
+          <br>2. <strong>Title Checkpoint:</strong> Fetch runtime page title using <code>driver.getTitle()</code> and verify against expected title.
+        </li>
+      </ul>
+    </div>
+
+    <div class="code-container">
+      <span class="code-label">Complete Program: URLTitleCheckpoint.java</span>
+      <pre>import org.openqa.selenium.chrome.ChromeDriver;
+
+public class URLTitleCheckpoint {
+
+    public static void main(String[] args) {
+
+        ChromeDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+
+        // ====================================================================
+        // PART 1: URL Checkpoint - Verify Wikipedia URL
+        // ====================================================================
+        driver.get("https://en.wikipedia.org/wiki/Wikipedia");
+
+        String actualUrl = driver.getCurrentUrl();
+        String expectedUrl = "https://en.wikipedia.org/wiki/Wikipedia";
+
+        System.out.println("Actual URL: " + actualUrl);
+        if (actualUrl.equals(expectedUrl)) {
+            System.out.println("PASS: URL Checkpoint matches expected value.");
+        } else {
+            System.out.println("FAIL: URL Checkpoint does not match!");
+        }
+
+        // ====================================================================
+        // PART 2: Title Checkpoint - Verify Google Page Title
+        // ====================================================================
+        driver.get("https://www.google.com");
+
+        String actualTitle = driver.getTitle();
+        String expectedTitle = "Google";
+
+        System.out.println("Actual Title: " + actualTitle);
+        if (actualTitle.equals(expectedTitle)) {
+            System.out.println("PASS: Title Checkpoint matches expected value.");
+        } else {
+            System.out.println("FAIL: Title Checkpoint does not match!");
+        }
+
+        driver.quit();
+    }
+}</pre>
+    </div>
+
+    <h3 style="color:var(--primary); margin: 15px 0 8px 0;">Exhaustive Line-by-Line Technical Explanation:</h3>
+    <table>
+      <thead>
+        <tr><th>Java Statement</th><th>Detailed Technical Working</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="code-hl">String actualUrl = driver.getCurrentUrl();</span></td>
+          <td>Directly reads the URL string from the browser address bar at runtime.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">if (actualUrl.equals(expectedUrl))</span></td>
+          <td>Performs exact string comparison. If identical, the test marks the URL verification step as PASSED.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">String actualTitle = driver.getTitle();</span></td>
+          <td>Parses the HTML document header and extracts the string inside the <code>&lt;title&gt;...&lt;/title&gt;</code> tag.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">if (actualTitle.equals(expectedTitle))</span></td>
+          <td>Verifies that the title equals <code>"Google"</code>. Confirms page rendered the intended interface.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="viva-card">
+      <h4>🎯 High-Frequency Viva Questions:</h4>
+      <div class="qa"><div class="q">Q1: What is a Checkpoint in automated software testing?</div><div class="a">Ans: A checkpoint is a comparison step where actual results produced by the application are evaluated against expected benchmarks to decide if a test case passed or failed.</div></div>
+      <div class="qa"><div class="q">Q2: Why is Title Checkpoint preferred over element checks?</div><div class="a">Ans: Checking page title is very fast and lightweight because it does not require scanning the entire DOM body.</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- EXPERIMENT 11 -->
+  <!-- ============================================================== -->
+  <section id="exp11" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">Experiment 11: Select &amp; Deselect Multi-Select Dropdown</h2>
+      <span class="exp-tag">Page 51-54 in Lab Manual &bull; File: MultiSelectDropdown.java</span>
+    </div>
+
+    <div class="write-box">
+      <h3>📝 What to Write in Your Exam Answer Sheet:</h3>
+      <ul>
+        <li><strong>Aim:</strong> To write a Selenium Java test script to demonstrate selecting and deselecting multiple options in a dropdown list using Selenium's <code>Select</code> class.</li>
+        <li><strong>Key Methods Demonstrated:</strong> <code>isMultiple()</code>, <code>selectByIndex()</code>, <code>selectByValue()</code>, <code>selectByVisibleText()</code>, <code>deselectByIndex()</code>, <code>deselectAll()</code>.</li>
+      </ul>
+    </div>
+
+    <div class="code-container">
+      <span class="code-label">Complete Program: MultiSelectDropdown.java</span>
+      <pre>import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class MultiSelectDropdown {
+
+    public static void main(String[] args) throws InterruptedException {
+
+        ChromeDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+
+        // Step 1: Open the HTML page containing multi-select dropdown
+        driver.get("file:///N:/6 th sem/st/stlab/11/multiselect.html");
+
+        // Step 2: Wrap the <select> WebElement inside Selenium's Select helper class
+        Select select = new Select(driver.findElement(By.id("depts")));
+
+        // Step 3: Check if dropdown supports multiple selections
+        System.out.println("Is Dropdown Multiple? " + select.isMultiple());
+
+        // Step 4: Select options using 3 different techniques
+        select.selectByIndex(1);                  // Selects 2nd option (ISE)
+        select.selectByValue("3");                // Selects option with value="3" (ECE)
+        select.selectByVisibleText("CIVIL");      // Selects option with text "CIVIL"
+
+        Thread.sleep(2000); // 2-second visual pause
+
+        // Step 5: Deselect specific options
+        select.deselectByIndex(1);                // Deselects ISE
+        select.deselectByVisibleText("CIVIL");    // Deselects CIVIL
+
+        Thread.sleep(2000); // 2-second visual pause
+
+        // Step 6: Deselect all remaining selected options
+        select.deselectAll();
+        System.out.println("All options deselected successfully.");
+
+        driver.quit();
+    }
+}</pre>
+    </div>
+
+    <h3 style="color:var(--primary); margin: 15px 0 8px 0;">Exhaustive Line-by-Line Technical Explanation:</h3>
+    <table>
+      <thead>
+        <tr><th>Java Statement</th><th>Detailed Technical Working</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="code-hl">import org.openqa.selenium.support.ui.Select;</span></td>
+          <td>Imports Selenium's utility class that provides dedicated methods for interacting with HTML <code>&lt;select&gt;</code> elements.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">Select select = new Select(driver.findElement(By.id("depts")));</span></td>
+          <td>Locates the dropdown by its unique ID <code>depts</code> and wraps the WebElement inside the <code>Select</code> helper object.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">select.isMultiple()</span></td>
+          <td>Checks if the dropdown has the boolean <code>multiple</code> attribute. Returns <code>true</code> for multi-select and <code>false</code> for single-select dropdowns.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">select.selectByIndex(1);</span></td>
+          <td>Selects an option based on its 0-based position in DOM order (index 0 is CSE, index 1 is ISE).</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">select.selectByValue("3");</span></td>
+          <td>Selects the option where the HTML attribute <code>value="3"</code> (ECE).</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">select.selectByVisibleText("CIVIL");</span></td>
+          <td>Selects the option matching display text <code>"CIVIL"</code> rendered on screen.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">select.deselectByIndex(1);</span></td>
+          <td>Unselects the option at index 1 (ISE).</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">select.deselectAll();</span></td>
+          <td>Clears every selection in the multi-select dropdown in a single call.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="viva-card">
+      <h4>🎯 High-Frequency Viva Questions:</h4>
+      <div class="qa"><div class="q">Q1: What happens if you call deselectAll() on a normal single-select dropdown?</div><div class="a">Ans: Selenium throws an <code>UnsupportedOperationException</code> because single-select dropdowns always retain one selected value.</div></div>
+      <div class="qa"><div class="q">Q2: Name the 3 selection methods in the Select class.</div><div class="a">Ans: <code>selectByIndex(int)</code>, <code>selectByValue(String)</code>, and <code>selectByVisibleText(String)</code>.</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- EXPERIMENT 12 -->
+  <!-- ============================================================== -->
+  <section id="exp12" class="card">
+    <div class="card-top">
+      <h2 class="exp-num">Experiment 12: Synchronization (Implicit &amp; Explicit Wait)</h2>
+      <span class="exp-tag">Page 55-58 in Lab Manual &bull; File: SynchronizationDemo.java</span>
+    </div>
+
+    <div class="write-box">
+      <h3>📝 What to Write in Your Exam Answer Sheet:</h3>
+      <ul>
+        <li><strong>Aim:</strong> To write a Selenium test script demonstrating Synchronization using Implicit Wait and Explicit Wait to handle race conditions between script execution and page rendering.</li>
+        <li><strong>Two Techniques:</strong>
+          <br>1. <strong>Implicit Wait:</strong> Global polling wait applied to all <code>findElement</code> calls. Throws <code>NoSuchElementException</code> on timeout.
+          <br>2. <strong>Explicit Wait:</strong> Conditional dynamic wait applied to a specific WebElement. Throws <code>TimeoutException</code> on timeout.
+        </li>
+      </ul>
+    </div>
+
+    <div class="code-container">
+      <span class="code-label">Complete Program: SynchronizationDemo.java</span>
+      <pre>import java.time.Duration;
+import org.openqa.selenium.By;
+import org.openqa.selenium.NoSuchElementException;
+import org.openqa.selenium.TimeoutException;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+public class SynchronizationDemo {
+
+    // ========================================================================
+    // PART 1: Implicit Wait Demonstration
+    // ========================================================================
+    public static void implicitWaitDemo() {
+        ChromeDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+        driver.get("file:///N:/6 th sem/st/stlab/12/sample.html");
+
+        // Set global implicit wait of 10 seconds (Selenium 4 Duration API)
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+        // Test 1: Present Element (Passes immediately without waiting)
+        try {
+            String text = driver.findElement(By.id("welcome")).getText();
+            System.out.println("Test 1 Passed using Implicit Wait: " + text);
+        } catch (NoSuchElementException e) {
+            System.out.println("Test 1 Failed using Implicit Wait");
+        }
+
+        // Test 2: Non-existent Element (Waits full 10s, then catches exception)
+        try {
+            driver.findElement(By.id("abcd")).getText();
+            System.out.println("Test 2 Passed using Implicit Wait");
+        } catch (NoSuchElementException e) {
+            System.out.println("Test 2 Failed after 10s timeout as expected!");
+        }
+
+        driver.quit();
+    }
+
+    // ========================================================================
+    // PART 2: Explicit Wait Demonstration
+    // ========================================================================
+    public static void explicitWaitDemo() {
+        ChromeDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+        driver.get("file:///N:/6 th sem/st/stlab/12/sample.html");
+
+        // Create WebDriverWait instance with 10-second timeout
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+        // Test 1: Wait until #welcome is visible (Passes immediately)
+        try {
+            WebElement el = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("welcome")));
+            System.out.println("Test 1 Passed using Explicit Wait: " + el.getText());
+        } catch (TimeoutException e) {
+            System.out.println("Test 1 Failed using Explicit Wait");
+        }
+
+        // Test 2: Wait for non-existent element #abcd (Waits full 10s, then catches TimeoutException)
+        try {
+            wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("abcd")));
+            System.out.println("Test 2 Passed using Explicit Wait");
+        } catch (TimeoutException e) {
+            System.out.println("Test 2 Failed after 10s TimeoutException as expected!");
+        }
+
+        driver.quit();
+    }
+
+    public static void main(String[] args) {
+        System.out.println("=== RUNNING IMPLICIT WAIT DEMO ===");
+        implicitWaitDemo();
+
+        System.out.println("\n=== RUNNING EXPLICIT WAIT DEMO ===");
+        explicitWaitDemo();
+    }
+}</pre>
+    </div>
+
+    <h3 style="color:var(--primary); margin: 15px 0 8px 0;">Exhaustive Line-by-Line Technical Explanation:</h3>
+    <table>
+      <thead>
+        <tr><th>Java Statement</th><th>Detailed Technical Working</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="code-hl">driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));</span></td>
+          <td>Sets a global 10-second timeout. When any <code>findElement</code> call is executed, WebDriver repeatedly polls the DOM every 500ms until the element appears or 10 seconds expire.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">catch (NoSuchElementException e)</span></td>
+          <td>When an implicit wait exceeds its timeout without finding the element, it throws <code>NoSuchElementException</code>.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));</span></td>
+          <td>Instantiates an explicit wait controller tied to this driver with a maximum timeout of 10 seconds.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("welcome")));</span></td>
+          <td>Explicit wait evaluator: repeatedly checks if the target element exists in DOM AND is visible (height &gt; 0, width &gt; 0, display != none). Returns the <code>WebElement</code> as soon as condition becomes true.</td>
+        </tr>
+        <tr>
+          <td><span class="code-hl">catch (TimeoutException e)</span></td>
+          <td>When an explicit wait condition is not fulfilled within the timeout period, it throws <code>TimeoutException</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="viva-card">
+      <h4>🎯 High-Frequency Viva Questions:</h4>
+      <div class="qa"><div class="q">Q1: Compare Implicit Wait vs Explicit Wait (Must-Know Viva Question):</div><div class="a">
+        <table>
+          <thead>
+            <tr><th>Feature</th><th>Implicit Wait</th><th>Explicit Wait</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Scope</strong></td><td>Global (applies to all elements)</td><td>Targeted (applies to specific element)</td></tr>
+            <tr><td><strong>Condition</strong></td><td>Only checks element presence in DOM</td><td>Checks custom conditions (clickable, visible, text present)</td></tr>
+            <tr><td><strong>Exception on Timeout</strong></td><td><code>NoSuchElementException</code></td><td><code>TimeoutException</code></td></tr>
+            <tr><td><strong>Best Practice</strong></td><td>Use sparingly; can slow down negative tests</td><td>Recommended standard for robust automation</td></tr>
+          </tbody>
+        </table>
+      </div></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Software Testing Laboratory (22CSL72) &bull; VTU 7th/6th Semester CSE</p>
+    <p>Department of Computer Science &amp; Engineering &bull; Ready for your lab exam!</p>
+  </footer>
+
+</div>
+
+</body>
+</html>

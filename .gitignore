@@ -1,0 +1,6 @@
+# Ignore large binary jars and caches
+*.jar
+**/chromedriver/**
+**/win64*/**
+**/.metadata/**
+*.zip

@@ -1,0 +1,3087 @@
+Total pages: 58
+=== PAGE 1 ===
+ 
+ 
+ 
+ 
+DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING 
+ 
+LAB MANUAL 
+Academic year 
+2025-2026 
+Semester 
+VII 
+LAB Course Code & Name 
+22CSL72 
+Software Testing Lab 
+LAB Course Coordinator 
+Lavanya C 
+ 
+ 
+ 
+Prepared by 
+Verified 
+by 
+ 
+ 
+ 
+Approved by 
+1. Ms.Lavanya C 
+2. Dr.Vijayasekaran 
+3. Ms.Chitra C 
+4. Ms.Vernika Singh 
+5. Sukhmanpreeth 
+Kaur 
+ 
+ 
+ 
+Module 
+coordinator 
+name 
+ 
+Dr.Rajalakshmi B 
+HoD- CSE1 
+ 
+Dr. Asha Joseph 
+HoD- CSE2 
+
+=== PAGE 2 ===
+ 
+
+=== PAGE 3 ===
+New Horizon College of Engineering, Bengaluru 
+ 
+Department: Computer Science & Engineering 
+Academic Semester: 2025-26 
+Semester: 7 
+Section: A, B, 
+C, D, E 
+Course Code: 22CSL72 
+Course: Software Testing Lab 
+Course Instructor: 
+Contact Hours /week: 2 
+Hours 
+# of credits: 01 
+CIE: 50 
+SEE: 50 
+Exam Hours: 3 Hrs 
+ 
+ 
+Prerequisites if any: 
+Course Code 
+Course Name 
+Description 
+Semester 
+22CSE361 
+Web Design Technologies 
+Basic Java Programming 
+HTML & CSS Fundamentals 
+Assertion Techniques 
+3 
+ 
+ 
+Content delivery: 
+Chalk and Talk, Power Point Presentation, Smart Board, Case Studies, 
+Practical applications in Laboratory, Expert Lectures. 
+ 
+S.No. 
+List of Experiments 
+PART A 
+1. 
+Consider any ATM system, design and develop a program in a language of your choice 
+for the same. Create the test cases for the following scenarios: Unsuccessful 
+operation due to invalid account type. 
+i) 
+Successful selection of amount to be withdrawn. 
+ii) 
+Expected message due to amount to withdraw is greater than possible 
+balance. 
+iii) 
+Unsuccessful operation due to enter wrong PIN number 3 times Execute 
+the test cases manually and discuss the result. 
+2 
+Design and develop a program in a language of your choice to solve the triangle 
+problem defined as follows: Accept two integers which are supposed to be Accept a 
+person's weight (kg) and height (m), compute BMI = weight / height² and classify: 
+
+=== PAGE 4 ===
+i. 
+< 18.5: Underweight 
+ii. 
+18.5–24.9: Normal 
+iii. 
+25–29.9: Overweight 
+iv. 
+≥ 30: Obese 
+Execute the test cases manually and discuss the result. 
+3. 
+Design, develop, code and run the program in any suitable language to implement 
+the Commission Problem. Analyze it from the perspective boundary value testing. 
+Create different test cases based on the following variants, execute the test cases by 
+using Junit and discuss the test results. 
+i) 
+Normal Boundary Value Testing 
+ii) 
+Robust Boundary Value Testing 
+iii) 
+Worst-Case Boundary Value Testing 
+iv) 
+Robust Worst-Case Boundary Value Testing 
+4. 
+Design, develop, code and run the program in any suitable language to implement the 
+NextDate function. Analyze it from the perspective boundary value testing. Create 
+different test cases, execute these test cases by using JUnit and discuss the test 
+results. 
+i) 
+Weak Normal Equivalence Class Testing 
+ii) 
+Strong Normal Equivalence Class Testing 
+iii) 
+Weak Robust Equivalence Class Testing 
+iv) 
+Strong Robust Equivalence Class Testing 
+5. 
+Demonstrate White box testing techniques using open-source testing tool JUnit and 
+ECLEMMA. Implement and execute test cases for achieving full statement coverage, 
+decision/branch coverage and condition coverage for the triangle program. 
+6. 
+Demonstrate White box testing techniques using open-source testing tool JUnit and 
+ECLEMMA. Implement and execute test cases for achieving full statement coverage, 
+decision/branch coverage and condition coverage for Next Date function 
+
+=== PAGE 5 ===
+PART - B 
+7. 
+Designing Test Cases using Selenium IDE 
+8. 
+Write an automated selenium script to login into a web page 
+9. 
+Write a test program to list the total number of objects present on a web page 
+10. 
+Write a test program to demonstrate URL and title check point 
+11. 
+Write a test program to demonstrate selecting and deselecting option from multi 
+select dropdown 
+12. 
+Write a test program to demonstrate Synchronization 
+
+=== PAGE 6 ===
+ 
+ 
+Department of Computer Science & Engineering. 
+SOFTWARE TESTING LAB [22CSL72] 
+LAB RUBRICS 
+ 
+Internal Assessment Marks: 50 
+ 
+ 
+Divided into two components: 
+Continuous Assessment: 30Marks 
+Internal Test 
+: 20 Marks 
+Continuous Assessment: 
+i) 
+Will be carried out in every lab (for 12 labs- 12 experiments) 
+ii) 
+Each lab will be evaluated for 30 marks 
+Break up of 30 marks (in every lab): 
+Will be carried out in every lab (for 12 labs – 12 experiments) 
+ 
+ 
+Attributes 
+Descriptors 
+Scores 
+Program 
+Write-up (10) 
+Complete program with proper variable naming, 
+commenting 
+10 
+Complete program with not-so-proper variable 
+naming, poor commenting 
+6-8 
+Incomplete code 
+<5 
+Not Written 
+0 
+Execution & 
+Results (10) 
+Passes all specified test cases efficiently 
+10 
+Fails in some test cases 
+6-8 
+Incomplete execution 
+<5 
+Viva Voce (5) 
+Viva questions answered correctly 
+5 
+Viva questions answered satisfactorily 
+3 
+Do not answer any question 
+0 
+Record 
+completion 
+and 
+submission (5) 
+Completed record and observation on time 
+5 
+Fails to submit the record in time / incomplete 
+submission 
+0 
+
+=== PAGE 7 ===
+Internal Test- 1+2: 10+10 Marks (Total of 2 CIE) 
+ 
+SN 
+EXPLANATION 
+CIE1(MARKS) 
+CIE2(MARKS) 
+01 
+Write up 
+3 
+3 
+02 
+Execution and results 
+5 
+5 
+03 
+Viva Voce 
+2 
+2 
+TOTAL 
+10 
+10 
+ 
+Attributes 
+Descriptors 
+Scores 
+Conduction of 
+experiment/ 
+Writing the 
+program (3) 
+Student can completely write and type the program and 
+able to explain to working of program 
+3 
+Student can explain 75% their program 
+2 
+Student can explain 50% of their program 
+1 
+Student can’t explain program 
+0 
+Execution of 
+program 
+/output (5) 
+Execution of program without error 
+5 
+Partial Execution of program without error 
+3-4 
+No Execution of program 
+0 
+Viva Voce (2) 
+Answers correctly 
+2 
+Answers satisfactorily 
+1 
+Do not answer any question 
+0 
+ 
+ 
+SEE Assessment Marks: 50 Marks 
+Attributes 
+Descriptors 
+Scores 
+Conduction of 
+experiment/ 
+Writing the 
+program (10) 
+Student can completely write and type the program and 
+able to explain to working of program 
+10 
+Student can explain 75% their program 
+6-8 
+Student can explain 50% of their program 
+3-5 
+Student can’t explain program 
+0-2 
+Execution of 
+program 
+/output (30) 
+Execution of program without error 
+30 
+Partial Execution of program without error 
+15-20 
+No Execution of program 
+0 
+Viva Voce (10) 
+Answers correctly 
+10 
+Answers satisfactorily 
+6-8 
+Do not answer any question 
+0 
+ 
+ 
+ 
+Lab Course Faculty 
+Course Coordinator 
+
+=== PAGE 8 ===
+ 
+
+=== PAGE 9 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 1 of 48 
+ 
+ 
+ 
+ 
+ 
+Experiment 1 
+Consider any ATM system, design and develop a program in a language of your choice for the same. 
+Create the test cases for the following scenarios: Unsuccessful operation due to invalid account type. 
+i. 
+Successful selection of amount to be withdrawn. 
+ii. 
+Expected message due to amount to withdraw is greater than possible balance. 
+iii. 
+Unsuccessful operation due to enter wrong PIN number 3 times Execute the test cases manually 
+and discuss the result. 
+ 
+Java Program 
+import java.util.Scanner; 
+ 
+public class ATMSystem { 
+private static final String VALID_PIN = "1234"; 
+private static final String VALID_ACCOUNT_TYPE = "Savings"; 
+private static double balance = 5000.0; 
+private static int pinAttempts = 0; 
+public static void main(String[] args) { 
+Scanner scanner = new Scanner(System.in); 
+ 
+// Step 1: PIN Verification 
+while (pinAttempts < 3) { 
+System.out.print("Enter your PIN: "); 
+String enteredPin = scanner.nextLine(); 
+if (enteredPin.equals(VALID_PIN)) { 
+System.out.println("PIN verified successfully."); 
+break; 
+} else { 
+pinAttempts++; 
+System.out.println("Incorrect PIN. Attempts left: " + (3 - pinAttempts)); 
+} 
+} 
+ 
+if (pinAttempts == 3) { 
+System.out.println("Account locked due to 3 incorrect PIN attempts."); 
+return; 
+} 
+// Step 2: Account Type Selection 
+System.out.print("Enter account type (Savings/Current): "); 
+String accountType = scanner.nextLine(); 
+if (!accountType.equalsIgnoreCase(VALID_ACCOUNT_TYPE)) { 
+System.out.println("Invalid account type. Transaction failed."); 
+return; } 
+
+=== PAGE 10 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 2 of 48 
+ 
+ 
+ 
+ 
+// Step 3: Withdrawal 
+System.out.print("Enter amount to withdraw: "); 
+double amount = scanner.nextDouble(); 
+ 
+if (amount <= balance) { 
+balance -= amount; 
+System.out.println("Withdrawal successful. Remaining balance: " + balance); 
+} else { 
+System.out.println("Insufficient balance. Transaction failed."); 
+} 
+ 
+scanner.close(); 
+} 
+} 
+OUTPUT: 
+ 
+
+=== PAGE 11 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 3 of 48 
+ 
+ 
+ 
+ 
+ 
+ 
+TEST CASE 1: Validity of ATM PIN entered by the user 
+ 
+Project Information 
+Test Information 
+Project Name: 
+ATM 
+Test Name: 
+Invalid PIN Number 
+Project ID: 
+ATM_01 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+This test case is to verify the functionality with invalid pin number 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Expected Result 
+Actual Result 
+Status 
+(Pass/Fail 
+) 
+1. 
+Insert valid card in 
+the insertion point 
+of ATM 
+Valid ATM 
+card 
+ATM should display 
+the PIN number entry 
+screen 
+ATM displays the 
+PIN number entry 
+screen 
+Pass 
+2. 
+Enter incorrect 
+PIN 
+(1st Attempt) 
+Invalid PIN 
+ATM should not 
+validate PIN and 
+prompts customer to 
+reenter PIN. 
+ATM does not 
+validate PIN and 
+prompts customer to 
+reenter PIN. 
+Pass 
+3. 
+Reenter 
+incorrect PIN 
+(2nd Attempt) 
+Invalid PIN 
+ATM should not 
+validate PIN and 
+prompts customer to 
+reenter PIN 
+ATM does not 
+validate PIN and 
+prompts customer to 
+reenter PIN 
+Pass 
+4. 
+Reenter 
+incorrect PIN 
+(3rd Attempt) 
+Invalid PIN 
+ATM should not 
+validate PIN and 
+blocks the card 
+ATM does not 
+validate PIN and 
+blocks the card 
+Pass 
+5. 
+Enter Correct 
+PIN 
+Valid PIN 
+ATM should validate 
+the PIN and display 
+the Account type 
+selection module 
+ATM validates the 
+PIN and displays the 
+Account type 
+selection module 
+Pass 
+
+=== PAGE 12 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 4 of 48 
+ 
+ 
+ 
+TEST CASE 2: Validity of Account type selection choice 
+ 
+Project Information 
+Test Information 
+Project Name: 
+ATM 
+Test Name: 
+Invalid Account Type 
+Project ID: 
+ATM_02 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: This test case is to verify the functionality with invalid account type 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+1. 
+Check working of 
+Account type 
+selection module 
+Use entering a 
+valid PIN 
+The module displays 
+the two Account 
+types: Savings and 
+Current 
+The module should 
+display the two 
+Account types: 
+Savings and Current 
+Pass 
+2. 
+Check if valid input 
+for Savings 
+Account type 
+works 
+User selects 
+Savings 
+Account 
+A message saying 
+“You have selected 
+Savings Account.” 
+appears. 
+A message saying 
+“You have selected 
+Savings Account.” 
+should appear. 
+Pass 
+3. 
+Check if valid input 
+for Current 
+Account type 
+works 
+User selects 
+Current 
+Account 
+A message saying 
+“You have selected 
+Current Account.” 
+appears. 
+A message saying 
+“You have selected 
+Current Account.” 
+should appear. 
+Pass 
+4. 
+Check if invalid 
+inputs are handled 
+User enters an 
+invalid option 
+A message saying 
+“You have entered an 
+invalid input. Try 
+again.” appears. 
+A message saying 
+“You have entered an 
+invalid input. Try 
+again.” Should appear 
+appear. 
+Pass 
+ 
+TEST CASE 3: Successful selection of amount to be withdrawn. 
+ 
+Project Information 
+Test Information 
+Project Name: 
+ATM 
+Test Name: 
+Valid Withdrawal Amount 
+Project ID: 
+ATM_03 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+This test case is to verify the functionality of the withdrawal operation using valid inputs 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail 
+) 
+1. 
+Check working 
+of Withdrawal 
+module 
+User enters 
+‘2’ in 
+Operation 
+selection 
+module 
+A message saying 
+‘Enter amount to be 
+withdrawn:’ appears. 
+A message saying 
+‘Enter amount to be 
+withdrawn:’ should 
+appear. 
+Pass 
+2. 
+Check for valid 
+withdrawal 
+amount 
+User enters 
+‘500’ as 
+withdrawal 
+amount 
+A message saying 
+‘Please collect your 
+cash. Thank you.’ 
+appears. 
+A message saying 
+‘Please collect your 
+cash. Thank you.’ 
+should appear. 
+Pass 
+3. 
+Check balance 
+for previous 
+Test Case 
+User enters 
+‘1’ in 
+Operation 
+selection 
+module 
+A message saying 
+‘Your current balance 
+is: 4500’ appears. 
+A message saying 
+‘Your current balance 
+is: 4500’ should 
+appear. 
+Pass 
+
+=== PAGE 13 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 5 of 48 
+ 
+ 
+ 
+4. 
+Check for valid 
+withdrawal 
+amount 
+User enters 
+‘1000’ as 
+withdrawal 
+amount 
+A message saying 
+‘Please collect your 
+cash. Thank you.’ 
+appears. 
+A message saying 
+‘Please collect your 
+cash. Thank you.’ 
+should appear. 
+Pass 
+5. 
+Check balance 
+for previous 
+Test Case 
+User enters 
+‘1’ in 
+Operation 
+selection 
+module 
+A message saying 
+‘Your current balance 
+is: 3500’ appears. 
+A message saying 
+‘Your current balance 
+is: 3500’ should 
+appear. 
+Pass 
+ 
+ 
+RESULT & DISCUSSION 
+Test Report: 
+1. 
+Number of Test Cases Executed 
+15 
+2. 
+Number of Test Cases Passed 
+15 
+3. 
+Number of Test Cases Failed 
+0 
+
+=== PAGE 14 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 6 of 48 
+ 
+ 
+ 
+ 
+Experiment 2 
+Design and develop a program in a language of your choice to solve the problem defined as follows: 
+Accept two integers which are supposed to be Accept a person's weight (kg) and height (m), compute 
+BMI = weight / height² and classify: 
+• 
+< 18.5: Underweight 
+• 
+18.5–24.9: Normal 
+• 
+25–29.9: Overweight 
+• 
+≥ 30: Obese 
+Execute the test cases manually and discuss the result. 
+ 
+Java Program 
+ 
+import java.util.Scanner; 
+public class BMICalculator { 
+public static void main(String[] args) { 
+Scanner sc = new Scanner(System.in); 
+ 
+// Input 
+System.out.print("Enter weight in kilograms: "); 
+double weight = sc.nextDouble(); 
+ 
+System.out.print("Enter height in meters: "); 
+double height = sc.nextDouble(); 
+ 
+// BMI Calculation 
+double bmi = weight / (height * height); 
+System.out.printf("Your BMI is: %.2f\n", bmi); 
+ 
+// Classification 
+if (bmi < 18.5) { 
+System.out.println("Classification: Underweight"); 
+} else if (bmi >= 18.5 && bmi <= 24.9) { 
+System.out.println("Classification: Normal"); 
+} else if (bmi >= 25 && bmi <= 29.9) { 
+System.out.println("Classification: Overweight"); 
+} else { 
+System.out.println("Classification: Obese"); 
+} 
+} 
+} 
+
+=== PAGE 15 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 7 of 48 
+ 
+ 
+ 
+ 
+OUTPUT 
+ 
+ 
+ 
+TESTCASE 
+ 
+Test Case 
+ID 
+Weight 
+(kg) 
+Height (m) 
+BMI 
+Calculation 
+Expected 
+Classification 
+Actual 
+Output 
+Status 
+TC01 
+50 
+1.70 
+17.30 
+Underweight 
+Matches 
+Pass 
+TC02 
+65 
+1.70 
+22.49 
+Normal 
+Matches 
+Pass 
+TC03 
+78 
+1.70 
+26.99 
+Overweight 
+Matches 
+Pass 
+TC04 
+95 
+1.70 
+32.87 
+Obese 
+Matches 
+Pass 
+ 
+ 
+ 
+RESULT & DISCUSSION 
+ 
+Test Report: 
+ 
+1. 
+Number of Test Cases Executed 
+5 
+2. 
+Number of Test Cases Passed 
+5 
+3. 
+Number of Test Cases Failed 
+0 
+
+=== PAGE 16 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 8 of 48 
+ 
+ 
+ 
+ 
+Experiment 3 
+Design, develop, code and run the program in any suitable language to implement the Commission 
+Problem. Analyse it from the perspective boundary value testing. Create different test cases based on the 
+following variants, execute the test cases by using Junit and discuss the test results. 
+i) Normal Boundary Value Testing 
+ii) Robust Boundary Value Testing 
+iii) Worst-Case Boundary Value Testing 
+iv) Robust Worst-Case Boundary Value Testing 
+ 
+ 
+Java Program 
+import java.util.Scanner; 
+public class SalesCommission { 
+public static void main(String[] args) { 
+Scanner sc = new Scanner(System.in); 
+int locks, stocks, barrels; 
+int tlocks = 0, tstocks = 0, tbarrels = 0; 
+double lprice = 45.0, sprice = 30.0, bprice = 25.0; 
+double lsales, ssales, bsales, sales, comm = 0.0; 
+ 
+System.out.println("Enter the number of locks (enter -1 to exit):"); 
+locks = sc.nextInt(); 
+while (locks != -1) { 
+System.out.println("Enter the number of stocks and barrels:"); 
+stocks = sc.nextInt(); 
+barrels = sc.nextInt(); 
+tlocks = tlocks + locks; 
+tstocks = tstocks + stocks; 
+tbarrels = tbarrels + barrels; 
+System.out.println("Enter the number of locks (enter -1 to exit):"); 
+locks = sc.nextInt(); 
+} 
+System.out.println("\nTotal locks = " + tlocks); 
+System.out.println("Total stocks = " + tstocks); 
+System.out.println("Total barrels = " + tbarrels); 
+ 
+lsales = lprice * tlocks; 
+ssales = sprice * tstocks; 
+bsales = bprice * tbarrels; 
+
+=== PAGE 17 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 9 of 48 
+ 
+ 
+ 
+ 
+sales = lsales + ssales + bsales; 
+System.out.println("\nTotal sales = " + sales); 
+if (sales > 1800.0) { 
+comm = 0.10 * 1000.0; 
+comm += 0.15 * 800.0; 
+comm += 0.20 * (sales - 1800.0); 
+} else if (sales > 1000.0) { 
+comm = 0.10 * 1000.0; 
+comm += 0.15 * (sales - 1000.0); 
+} else { 
+comm = 0.10 * sales; 
+} 
+System.out.println("The commission is = " + comm); 
+ 
+sc.close(); 
+} 
+} 
+ 
+Junit Testcase 
+import static org.junit.jupiter.api.Assertions.assertEquals; 
+import org.junit.jupiter.api.Test; 
+ 
+public class SalesCommissionTest { 
+ 
+@Test 
+public void testCommissionBelow1000() { 
+double comm = SalesCommission.calculateCommission(5, 5, 5); 
+// sales = 45*5 + 30*5 + 25*5 = 500; commission = 10% of 500 = 50 
+assertEquals(50.0, comm, 0.001); 
+} 
+@Test 
+public void testCommissionBetween1000And1800() { 
+double comm = SalesCommission.calculateCommission(10, 10, 10); 
+// sales = 45*10 + 30*10 + 25*10 = 1000; commission = 10% of 1000 = 100 
+assertEquals(100.0, comm, 0.001); 
+ 
+double comm2 = SalesCommission.calculateCommission(12, 12, 12); 
+// sales = 45*12 + 30*12 + 25*12 = 1200; 
+// commission = 0.10*1000 + 0.15*(200) = 100 + 30 = 130 
+assertEquals(130.0, comm2, 0.001); 
+} 
+
+=== PAGE 18 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 10 of 48 
+ 
+ 
+ 
+ 
+@Test 
+public void testCommissionAbove1800() { 
+double comm = SalesCommission.calculateCommission(20, 20, 20); 
+// sales = 45*20 + 30*20 + 25*20 = 2000; 
+// comm = 0.10*1000 + 0.15*800 + 0.20*(200) = 100 + 120 + 40 = 260 
+assertEquals(260.0, comm, 0.001); 
+} 
+ 
+@Test 
+public void testZeroSales() { 
+double comm = SalesCommission.calculateCommission(0, 0, 0); 
+assertEquals(0.0, comm, 0.001); 
+} 
+} 
+OUTPUT 
+ 
+
+=== PAGE 19 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 11 of 48 
+ 
+ 
+ 
+Valid Input Data 
+ 
+Locks- L : 1<=L<=20 
+Stocks- S : 1<=S<=20 
+Barrels- B : 1<=B<=20 
+ 
+Invalid Input Data 
+Locks- L : L<1 & L>20 
+Stocks- S : S<1 & S>20 
+Barrels- B : B<1 & B>20 
+ 
+TESTCASES 
+ 
+Project Information 
+Test Information 
+Project Name: 
+Commission Problem 
+Test Name: 
+CP_BVA 
+Project ID: 
+CP_01 
+Original Author: 
+XYZ 
+Test Objective: 
+To find the Commission Problem for the given data using Normal BVA. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+L 
+S 
+B 
+1 
+Valid input to test 
+for 10% 
+Commission 
+5 
+10 
+5 
+10% commission 
+achieved 
+Calculating for 10% 
+Commission 
+Pass 
+2 
+Valid input to test 
+for 15% 
+Commission 
+10 
+15 
+10 
+15% commission 
+achieved 
+Calculating for 15% 
+Commission 
+Pass 
+3 
+Valid input to test 
+for 20% 
+Commission 
+20 
+20 
+20 
+20% commission 
+achieved 
+Calculating for 20% 
+Commission 
+Pass 
+4 
+Invalid input date 
+for L & B 
+0 
+15 
+-1 
+Enter the valid data 
+for L & B 
+Enter the valid data 
+for L & B 
+Fail 
+ 
+ 
+Project Information 
+Test Information 
+Project Name: 
+Commission Problem 
+Test Name: 
+CP_BVA 
+Project ID: 
+CP_01 
+Original Author: 
+XYZ 
+Test Objective: 
+To find the Commission Problem for the given data using Robust BVA. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+L 
+S 
+B 
+1 
+Valid input to test 
+for 10% 
+Commission 
+5 
+10 
+5 
+10% commission 
+achieved 
+Calculating for 
+10% 
+Commission 
+Pass 
+2 
+Invalid input date 
+for L & B 
+0 
+21 
+-1 
+Enter the valid data 
+for L, S & B 
+Enter the valid 
+data for L,S & B 
+Fail 
+
+=== PAGE 20 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 12 of 48 
+ 
+ 
+ 
+ 
+ 
+Project Information 
+Test Information 
+Project Name: 
+Commission Problem 
+Test Name: 
+CP_BVA 
+Project ID: 
+CP_01 
+Original Author: 
+XYZ 
+Test Objective: 
+To find the Commission Problem for the given data using Worst case BVA. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+L 
+S 
+B 
+1 
+Valid input to test 
+for 10% 
+Commission 
+19 
+10 
+2 
+10% commission 
+achieved 
+Calculating for 10% 
+Commission 
+Pass 
+2 
+Enter the valid 
+input data for L, B 
+& S 
+1 
+15 
+20 
+Enter the valid data 
+for L, B & S 
+Enter the valid data 
+for L, B & S 
+Fail 
+ 
+ 
+ 
+Project Information 
+Test Information 
+Project Name: 
+Commission Problem 
+Test Name: 
+CP_BVA 
+Project ID: 
+CP_01 
+Original Author: 
+XYZ 
+Test Objective: 
+To find the Commission Problem for the given data using Robust Worst case BVA. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+L 
+S 
+B 
+1 
+Valid input to test 
+for 10% 
+Commission 
+5 
+10 
+5 
+10% commission 
+achieved 
+Calculating for 
+10% 
+Commission 
+Pass 
+2 
+Check for Invalid 
+input data for L, S 
+& B 
+0 
+22 
+-1 
+Invalid input data 
+for L, S & B 
+Invalid input 
+data for L, S & B 
+Fail 
+ 
+RESULT: 
+Total Number of Test Case: 10 
+Number of Test Case pass: 6 
+Number of Test Case fail: 4 
+
+=== PAGE 21 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 13 of 48 
+ 
+ 
+ 
+Experiment 4 
+ 
+Design, develop, code and run the program in any suitable language to implement the NextDate function. 
+Analyse it from the perspective equivalence class testing. Create different test cases, execute these test 
+cases by using JUnit and discuss the test results. 
+i) Weak Normal Equivalence Class Testing 
+ii) Strong Normal Equivalence Class Testing 
+i) Weak Robust Equivalence Class Testing 
+ii) Strong Robust Equivalence Class Testing 
+ 
+ 
+Java Program 
+import java.util.*; 
+public class date { 
+public String nextDate (int d, int m, int y) { 
+int nd, nm, ny; 
+if(d>31 || d<1 || m>12 || m <1 || y<1821 || y>2021){ 
+return ("Invalid date!"); 
+} 
+else if(m==2 || m==4 || m==6 || m==9 || m==11 ){ 
+if(d==31) 
+return("Invalid date!"); 
+else if(m==2){ 
+if(checkLeapYear(y)){ 
+if(d>29){ 
+return("Invalid date!"); 
+} 
+if(d == 29) { 
+nd = 1; 
+nm = 3; 
+ 
+ 
+ 
+ 
+ 
+} 
+else { 
+} 
+else { 
+ 
+} 
+ 
+ 
+nd = ++d; 
+nm = 2; 
+if(d>28){ 
+return("Invalid date!"); 
+} 
+
+=== PAGE 22 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 14 of 48 
+ 
+ 
+ 
+ 
+if(d == 28) { 
+nd = 1; 
+nm = 3; 
+} 
+ 
+else { 
+ 
+ 
+} 
+ 
+nd = ++d; 
+nm = 2; 
+ 
+ 
+} 
+else { 
+} 
+ny = y; 
+if (d == 30){ 
+nd = 1; 
+nm = ++m; 
+ 
+ 
+ 
+ 
+ 
+ 
+} 
+} 
+else { 
+} 
+else{ 
+ 
+ 
+} 
+ny = y; 
+ 
+ 
+nd = ++d; 
+nm = m; 
+if (d == 31 && m != 12){ 
+nd = 1; 
+nm = ++m; 
+ny = y; 
+} 
+else if (d == 31 && m == 12){ 
+nd = 1; 
+nm = 1; 
+ny = ++y; 
+} 
+else{ 
+ 
+ 
+ 
+} 
+} 
+ 
+ 
+nd = ++d; 
+nm = m; 
+ny = y; 
+
+=== PAGE 23 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 15 of 48 
+ 
+ 
+return("The next date is: "+nd+"-"+nm+"-"+ny); 
+} 
+
+=== PAGE 24 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 16 of 48 
+ 
+ 
+ 
+ 
+public static boolean checkLeapYear(int year){ 
+if(year % 400 == 0) 
+return true; 
+else if(year % 100 == 0) 
+return false; 
+else if(year % 4 == 0) 
+return true; 
+else 
+ 
+} } 
+return false; 
+1. Weak Normal Equivalence Class - JUnit Test Cases 
+import static org.junit.Assert.*; 
+import org.junit.Test; 
+ 
+public class WN_ECT { 
+@Test 
+public void test1() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(14, 6, 2000), "The next date is: 15-6-2000"); 
+} 
+} 
+2. Strong Normal Equivalence Class - JUnit Test Cases 
+import static org.junit.Assert.*; 
+import org.junit.Test; 
+public class SN_ECT { 
+@Test 
+public void test1() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(14, 6, 2000), "The next date is: 15-6-2000"); 
+} 
+} 
+ 
+3. Weak Robust Equivalence Class - JUnit Test Cases 
+import static org.junit.Assert.*; 
+import org.junit.Test; 
+ 
+public class WR_ECT { 
+@Test 
+public void test1() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(15, 6, 2001), "The next date is: 16-6-2001"); 
+
+=== PAGE 25 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 17 of 48 
+ 
+ 
+} 
+@Test 
+public void test2() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(0, 6, 1822), "Invalid date!"); 
+} 
+@Test 
+public void test3() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(15, 13, 1921), "Invalid date!"); 
+} 
+@Test 
+public void test4() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(15, 6, 2028), "Invalid date!"); 
+} 
+} 
+4. Strong Robust Equivalence Class - JUnit Test Cases 
+import static org.junit.Assert.*; 
+import org.junit.Test; 
+public class SR_ECT { 
+@Test 
+public void test1() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(15, 6, 2001), "The next date is: 16-6-2001"); 
+} 
+@Test 
+public void test2() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(0, 6, 1822), "Invalid date!"); 
+} 
+@Test 
+public void test3() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(15, 13, 1921), "Invalid date!"); 
+} 
+@Test 
+public void test4() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(15, 6, 2028), "Invalid date!"); 
+
+=== PAGE 26 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 18 of 48 
+ 
+ 
+} 
+@Test 
+public void test5() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(0, 13, 2021), "Invalid date!"); 
+} 
+@Test 
+public void test6() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(41, 1, 1785), "Invalid date!"); 
+} 
+@Test 
+public void test7() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(5, 15, 2112), "Invalid date!"); 
+} 
+@Test 
+public void test8() { 
+date d1 = new date(); 
+assertEquals(d1.nextDate(46, 19, 1512), "Invalid date!"); 
+} 
+} 
+
+=== PAGE 27 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 19 of 48 
+ 
+ 
+TEST CASES 
+Test Case Name 
+: Equivalence Class Testing for NextDate function 
+Test Data 
+: Day, Month and Year 
+Pre-condition 
+: Day {1 <= d <= 31}, Month {1 <= m <= 12}, Year {1821 <= y <= 2021} 
+Test Objective 
+: To find the next date for the given valid date. 
+ 
+i) TEST CASES FOR WEAK NORMAL ECP TESTING 
+ 
+Project Information 
+Test Information 
+Project Name: 
+NextDate 
+Test Name: 
+ND_WN_ECP 
+Project ID: 
+NextDate_01 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+To find the next date for the given date using Weak Normal ECP. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+d 
+m 
+y 
+ND_WN_ECP 
+_01 
+A date that contains 
+1 valid input each 
+from date, month 
+and year. 
+1 
+4 
+6 
+2000 
+A message is 
+displayed as 
+“The next date 
+is: 15-6-2000” 
+A message must 
+be displayed as 
+“The next date 
+is: 15-6-2000” 
+Pass 
+ 
+ii) 
+TEST CASES FOR STRONG NORMAL ECP TESTING 
+ 
+Project Information 
+Test Information 
+Project Name: 
+NextDate 
+Test Name: 
+ND_SN_ECP 
+Project ID: 
+NextDate_01 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+To find the next date for the given date using Strong Normal ECP. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+d 
+m 
+y 
+ND_SN_ECP_ 
+01 
+A date that contains 
+1 valid input each 
+from date, month 
+and year. 
+1 
+4 
+6 
+2000 
+A message is 
+displayed as 
+“The next date 
+is: 15-6-2000” 
+A message must 
+be displayed as 
+“The next date 
+is: 15-6-2000” 
+Pass 
+ 
+iii) 
+TEST CASES FOR WEAK ROBUST ECP TESTING 
+ 
+Project Information 
+Test Information 
+Project Name: 
+NextDate 
+Test Name: 
+ND_WR_ECP 
+Project ID: 
+NextDate_01 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+To find the next date for the given date using Weak Robust ECP. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+d 
+m 
+y 
+ND_WR_ECP 
+_01 
+A date that contains 
+1 valid input each 
+from date, month 
+and year. 
+1 
+5 
+6 
+2001 
+A message is 
+displayed as 
+“The next date 
+is: 16-6-2001” 
+A message must 
+be displayed as 
+“The next date 
+is: 16-6-2001” 
+Pass 
+
+=== PAGE 28 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 20 of 48 
+ 
+ 
+ 
+ND_WR_ECP 
+_02 
+Invalid day. 
+0 
+6 
+1822 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_WR_ECP 
+_03 
+Invalid month. 
+1 
+5 
+1 
+3 
+1921 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_WR_ECP 
+_04 
+Invalid year. 
+1 
+5 
+6 
+2028 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ 
+ 
+TEST CASES FOR STRONG ROBUST ECP TESTING 
+ 
+Project Information 
+Test Information 
+Project Name: 
+NextDate 
+Test Name: 
+ND_SR_ECP 
+Project ID: 
+NextDate_01 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+To find the next date for the given date using Strong Robust ECP. 
+Case No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+d 
+m 
+y 
+ND_SR_ECP_ 
+01 
+A date that contains 
+1 valid input each 
+from date, month 
+and year. 
+1 
+5 
+6 
+2001 
+A message is 
+displayed as 
+“The next date 
+is: 16-6-2001” 
+A message must 
+be displayed as 
+“The next date 
+is: 16-6-2001” 
+Pass 
+ND_SR_ECP_ 
+02 
+Invalid day. 
+0 
+6 
+1822 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_SR_ECP_ 
+03 
+Invalid month. 
+1 
+5 
+1 
+3 
+1921 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_SR_ECP_ 
+04 
+Invalid year. 
+1 
+5 
+6 
+2028 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_SR_ECP_ 
+05 
+Invalid day and 
+month. 
+0 
+1 
+3 
+2021 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_SR_ECP_ 
+06 
+Invalid day and 
+year. 
+4 
+1 
+1 
+1785 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_SR_ECP_ 
+07 
+Invalid month and 
+year. 
+5 
+1 
+5 
+2112 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+ND_SR_ECP_ 
+08 
+Invalid day, month 
+and year. 
+4 
+6 
+1 
+9 
+1512 
+A message is 
+displayed 
+as 
+“Invalid date!” 
+A message must 
+be displayed as 
+“Invalid date!” 
+Pass 
+
+=== PAGE 29 ===
+SOFTWARE TESTING LAB 
+22CSL72 
+Dept of CSE 
+Page 21 of 48 
+ 
+ 
+ 
+EXECUTION 
+1. Weak Normal ECT - JUnit Test Cases Result 
+ 
+ 
+2. Strong Normal ECT - JUnit Test Cases Result 
+ 
+ 
+ 
+3. Weak Robust ECT - JUnit Test Cases Result 
+ 
+ 
+ 
+4. Strong Robust ECT - JUnit Test Cases Result 
+ 
+
+=== PAGE 30 ===
+Software Testing Lab 
+22CSL72 
+Page 22 of 48 
+ 
+ 
+ 
+ 
+RESULT & DISCUSSION 
+ 
+Test Report: 
+1. Number of Test Cases Executed 
+14 
+2. Number of Test Cases Passed 
+14 
+3. Number of Test Cases Failed 
+0 
+
+=== PAGE 31 ===
+Software Testing Lab 
+22CSL72 
+Page 23 of 48 
+ 
+ 
+ 
+ 
+Experiment 5 
+ 
+Demonstrate white box testing techniques using open-source testing tool JUnit and ECLEMMA. Implement 
+and execute test cases for achieving full statement coverage, decision/branch coverage and condition 
+coverage for the triangle problem. 
+Java Program 
+import java.util.*; 
+public class triangle { 
+public String check (int a, int b, int c){ 
+while(true){ 
+if(a>=1 && a<=200 && b>=1 && b<=200 && c>=1 && c<=200){ 
+if((a < b+c) && (b < a+c) && (c < b+a)){ 
+if(a == b && b == c) 
+return ("Given dimensions form an equilateral triangle!"); 
+else if(a==b || b==c || c==a) 
+return("Given dimensions form an isosceles triangle!"); 
+ 
+ 
+} 
+else { 
+else 
+return("Given dimensions form a scalene triangle!"); 
+ 
+} 
+} 
+else{ 
+return("Given dimensions do not form a triangle!"); 
+return("Enter a valid input!"); 
+} 
+} 
+} 
+} 
+ 
+JUnit Test Cases for Complete Coverage 
+import static org.junit.Assert.*; 
+import org.junit.Test; 
+ 
+import org.junit.Test; 
+
+=== PAGE 32 ===
+Software Testing Lab 
+22CSL72 
+Page 24 of 48 
+ 
+ 
+public class triangleTest { 
+
+=== PAGE 33 ===
+Software Testing Lab 
+22CSL72 
+Page 25 of 48 
+ 
+ 
+ 
+ 
+@Test 
+public void test1() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(1, 2, 3), "Given dimensions do not form a triangle!"); 
+} 
+ 
+ 
+@Test 
+public void test2() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(2, 2, 2), "Given dimensions form an equilateral triangle!"); 
+} 
+ 
+@Test 
+public void test3() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(2, 2, 3), "Given dimensions form an isosceles triangle!"); 
+} 
+@Test 
+public void test4() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(4, 5, 6), "Given dimensions form a scalene triangle!"); 
+} 
+ 
+@Test 
+public void test5() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(-4, 5, 6), "Enter a valid input!"); 
+} 
+ 
+@Test 
+public void test6() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(4, 5, 4), "Given dimensions form an isosceles triangle!"); 
+} 
+ 
+@Test 
+public void test7() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(5, 4, 4), "Given dimensions form an isosceles triangle!"); 
+} 
+ 
+@Test 
+public void test8() { 
+triangle t1 = new triangle(); 
+
+=== PAGE 34 ===
+Software Testing Lab 
+22CSL72 
+Page 26 of 48 
+ 
+ 
+ 
+ 
+assertEquals(t1.check(7, 4, 2), "Given dimensions do not form a triangle!"); 
+} 
+ 
+@Test 
+public void test9() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(4, 7, 2), "Given dimensions do not form a triangle!"); 
+} 
+@Test 
+public void test10() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(4, -5, 6), "Enter a valid input!"); 
+ 
+} 
+ 
+ 
+@Test 
+public void test11() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(4, 5, -6), "Enter a valid input!"); 
+} 
+ 
+@Test 
+public void test12() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(4, 205, -6), "Enter a valid input!"); 
+} 
+ 
+@Test 
+public void test13() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(204, 205, 209), "Enter a valid input!"); 
+} 
+ 
+@Test 
+public void test14() { 
+triangle t1 = new triangle(); 
+assertEquals(t1.check(5, 5, 209), "Enter a valid input!"); 
+} 
+
+=== PAGE 35 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+TEST CASES FOR TRIANGLE PROGRAM 
+ 
+Project Information 
+Test Information 
+Project Name: 
+Triangle 
+Test Name: 
+Triangle Code Coverage 
+Project ID: 
+Triangle_02 
+Original Author: 
+Rahul M Dinesh 
+Test Objective: 
+To check whether three given sides forms a scalene or equilateral or isosceles triangle or if given 
+sides do not form a triangle or if given sides are invalid inputs. 
+Case 
+No. 
+Test Case 
+Description 
+Test Data 
+Observed Result 
+Expected Result 
+Status 
+(Pass/Fail) 
+a 
+b 
+c 
+Triangle 
+_Cov_1 
+Check for dimensions 
+that do not form a 
+triangle. 
+1 
+2 
+3 
+A message saying 
+‘Given dimensions do 
+not form a triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions do 
+not form a triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_2 
+Check for dimensions 
+that form an 
+equilateral triangle. 
+2 
+2 
+2 
+A message saying 
+‘Given dimensions form 
+an equilateral triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions form 
+an equilateral triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_3 
+Check for dimensions 
+that form an isosceles 
+triangle. 
+4 
+4 
+5 
+A message saying 
+‘Given dimensions form 
+an isosceles triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions form 
+an isosceles triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_4 
+Check for dimensions 
+that form a scalene 
+triangle. 
+4 
+5 
+6 
+A message saying 
+‘Given dimensions form 
+a scalene triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions form 
+a scalene triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_5 
+Check for dimensions 
+that are not valid 
+inputs. 
+-4 
+5 
+6 
+A message is displayed 
+as “Enter a valid input!” 
+A message must be 
+displayed as “Enter a 
+valid input!” 
+Pass 
+Triangle 
+_Cov_6 
+Check for dimensions 
+that form an isosceles 
+triangle. 
+4 
+5 
+4 
+A message saying 
+‘Given dimensions form 
+an isosceles triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions form 
+an isosceles triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_7 
+Check for dimensions 
+that form an isosceles 
+triangle. 
+5 
+4 
+4 
+A message saying 
+‘Given dimensions form 
+an isosceles triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions form 
+an isosceles triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_8 
+Check for dimensions 
+that do not form a 
+triangle. 
+7 
+4 
+2 
+A message saying 
+‘Given dimensions do 
+not form a triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions do 
+not form a triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_9 
+Check for dimensions 
+that do not form a 
+triangle. 
+4 
+7 
+2 
+A message saying 
+‘Given dimensions do 
+not form a triangle!’ 
+appears. 
+A message saying 
+‘Given dimensions do 
+not form a triangle!’ 
+should appear. 
+Pass 
+Triangle 
+_Cov_10 
+Check for dimensions 
+that are not valid 
+inputs. 
+4 
+-5 
+6 
+A message is displayed 
+as “Enter a valid input!” 
+A message must be 
+displayed as “Enter a 
+valid input!” 
+Pass 
+Triangle 
+_Cov_11 
+Check for dimensions 
+that are not valid 
+inputs. 
+4 
+5 
+-6 
+A message is displayed 
+as “Enter a valid input!” 
+A message must be 
+displayed as “Enter a 
+valid input!” 
+Pass 
+Triangle 
+_Cov_12 
+Check for dimensions 
+that are not valid 
+inputs. 
+4 
+20 
+5 
+-6 
+A message is displayed 
+as “Enter a valid input!” 
+A message must be 
+displayed as “Enter a 
+valid input!” 
+Pass 
+
+=== PAGE 36 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+Triangle 
+_Cov_13 
+Check for dimensions 
+that are not valid 
+inputs. 
+20 
+4 
+20 
+5 
+20 
+9 
+A message is displayed 
+as “Enter a valid input!” 
+A message must be 
+displayed as “Enter a 
+valid input!” 
+Pass 
+Triangle 
+_Cov_14 
+Check for dimensions 
+that are not valid 
+inputs. 
+5 
+5 
+20 
+9 
+A message is displayed 
+as “Enter a valid input!” 
+A message must be 
+displayed as “Enter a 
+valid input!” 
+Pass 
+ 
+EXECUTION 
+ 
+ 
+ 
+RESULT & DISCUSSION: Thus, the above programs are written and executed using JUnit and 
+ECLEMMA, and 100% coverage is achieved. 
+
+=== PAGE 37 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+Experiment 6 
+Demonstrate white box testing techniques using open-source testing tool JUnit and ECLEMMA. 
+Implement and execute test cases for achieving full statement coverage, decision/branch coverage and 
+condition coverage for the NextDate problem. 
+ 
+IMPLEMENTATION 
+ 
+1. NextDate function 
+import java.util.Scanner; 
+public class date { 
+public String nextDate (int d, int m, int y) { 
+int nd, nm, ny; 
+if(d>31 || d<1 || m>12 || m <1 || y<1821 || y>2021){ 
+return ("Invalid date!"); 
+} 
+else if(m==2 || m==4 || m==6 || m==9 || m==11 ){ 
+if(d==31){ 
+return("Invalid date!"); 
+} 
+else if(m==2){ 
+if(checkLeapYear(y)){ 
+if(d>29){ 
+return("Invalid date!"); 
+} 
+if(d == 29) { 
+nd = 1; 
+nm = 3; 
+ 
+ 
+ 
+ 
+ 
+} 
+else { 
+} 
+else { 
+ 
+ 
+} 
+ 
+ 
+nd = ++d; 
+nm = 2; 
+if(d>28){ 
+return("Invalid date!"); 
+} 
+if(d == 28) { 
+nd = 1; 
+nm = 3; 
+} 
+else { 
+
+=== PAGE 38 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+} 
+ 
+nd = ++d; 
+nm = 2; 
+ 
+} 
+} 
+else { 
+ 
+ny = y; 
+ 
+ 
+if (d == 30){ 
+nd = 1; 
+nm = ++m; 
+ 
+ 
+ 
+ 
+ 
+ 
+} 
+} 
+else { 
+} 
+else{ 
+ 
+ 
+} 
+ny = y; 
+ 
+ 
+nd = ++d; 
+nm = m; 
+if (d == 31){ 
+if (m!=12){ 
+nd = 1; 
+nm = ++m; 
+ny = y; 
+ 
+ 
+ 
+ 
+ 
+ 
+} 
+else{ 
+} 
+else { 
+ 
+ 
+ 
+} 
+ 
+ 
+nd = 1; 
+nm = 1; 
+ny = ++y; 
+nd = ++d; 
+nm = m; 
+ny = y; 
+}} 
+return("The next date is: "+nd+"-"+nm+"-"+ny); 
+} 
+public static boolean checkLeapYear(int year){ 
+if(year % 400 == 0) 
+return true; 
+else if(year % 100 == 0) 
+return false; 
+else if(year % 4 == 0) 
+return true; 
+else 
+
+=== PAGE 39 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+} 
+return false; 
+} 
+ 
+ 
+EXECUTION 
+ 
+ 
+ 
+RESULT & DISCUSSION: Thus, the above programs are written and executed using JUnit and 
+ECLEMMA, and 100% coverage is achieved. 
+
+=== PAGE 40 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+Experiment: 7 
+Designing Test Cases using Selenium IDE. 
+ 
+ 
+IMPLEMENTATION 
+https://chrome.google.com/webstore/detail/selenium-ide/mooikfkahbdckldjjndioackbalphokd 
+ 
+Installing Selenium IDE 
+ 
+Step 1: Using Chrome, first, download the Selenium IDE extension from the Chrome Web Store by 
+clicking on the ‘Add to Chrome’ button. 
+ 
+ 
+Step 2: This will lead to a dialog box appearing at the top of the screen. Read the permissions that the 
+extension will have and click on ‘Add extension’. 
+
+=== PAGE 41 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Launching Selenium IDE and Creating a new Project 
+Step 3: Click on the Extension icon which looks like a puzzle piece, located in the top-right corner of the 
+screen. Then click on ‘Selenium IDE’. 
+ 
+Step 4: After the Selenium IDE extension launches, select ‘Record a new test in a new project’. 
+
+=== PAGE 42 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+Step 5: Give a suitable project name. 
+ 
+Recording and Running an Automated Test 
+Step 6: Provide the base URL. Then click ‘Start Recording’. 
+Step 7: Now, it will take you to the base URL. Perform some action like googling something or visiting a 
+website. These actions are being recorded by Selenium IDE. Once you are done, go to the Selenium IDE 
+window and click on ‘Stop Recording’. Then enter a suitable test name. 
+Step 8: Run the recorded steps as an automated test by clicking on the ‘Run current test’ button ( 𝖣 ) 
+ 
+TEST CASES 
+Test Case 1 - Manual Steps: 
+● 
+Open (http://www.google.com) 
+● 
+Type “nhce cse” in the Google Search Input Box 
+
+=== PAGE 43 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+● 
+Hit the ‘Enter’ key or click on ‘Search’ button 
+● 
+Scroll down to find the intended website and click on it. 
+● 
+Once the website loads, click on an link in the website (here, ‘Syllabus’) 
+● 
+Click on any button in the newly opened tab. 
+EXECUTION 
+ 
+ 
+ 
+ 
+ 
+RESULT: Thus, the demonstration of Selenium IDE for conducting test on a website is done 
+successfully. 
+
+=== PAGE 44 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+Experiment: 8 
+Write an automated selenium script to login into a web page by using Selenium Web driver, automate 
+any website using Java based Selenium Script. 
+ 
+IMPLEMENTATION 
+ 
+Installation 
+Step 1: 
+i) Go to the Chromium Driver website: https://chromedriver.chromium.org 
+ii) Download the latest stable release 
+i) Ensure that your Chrome browser is updated to the latest version 
+ 
+Step 2: 
+iii) Go to the Selenium website’s download page: https://www.selenium.dev/downloads/ 
+iv) Download the latest stable version of Selenium Server 
+ 
+Step 3: 
+i) Extract the jar file of Selenium Server Standalone and add it to the Eclipse project 
+ii) Right click on the Project in the Project Explorer ⟶ Build Path ⟶ Configure Build Path ⟶ 
+‘Libraries’ tab ⟶ Add External Jar 
+iii) Now, navigate to the Selenium Server Standalone jar, downloaded earlier and add it. 
+ 
+Java based Selenium Script 
+import org.openqa.selenium.By; 
+import org.openqa.selenium.chrome.ChromeDriver; 
+public class exp8 { 
+public static void main(String args[]){ 
+System.setProperty("webdriver.chrome.driver", "R:\\ST Lab \\Jar\\chromedriver.exe"); 
+ChromeDriver driver = new ChromeDriver(); 
+driver.manage().window().maximize(); 
+driver.get("file:///R:\\ST Lab\\login738.html"); 
+driver.findElement(By.name("username")).sendKeys("rahulmd"); 
+driver.findElement(By.name("password")).sendKeys("12345"); 
+driver.findElement(By.name("submit")).click(); 
+} } 
+
+=== PAGE 45 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+HTML code for Login Page 
+<form action="loginSuccess.html"> 
+<label><b>Username</b></label> 
+<input name="username" type="text" required> 
+<br/> 
+<label><b>Password</b></label> 
+<input name="password" type="password" required> 
+<br/> 
+<button name="submit" type="submit">Login</button> 
+</form> 
+ 
+ 
+HTML code for Login Sucess Page 
+<h1>Login Successful!</h1> 
+ 
+ 
+EXECUTION 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+RESULT: Thus, the above program, written and executed using selenium web driver has successfully 
+tested the login functionality of a sample web page. 
+
+=== PAGE 46 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+Experiment: 9 
+Write a test program to list the total number of objects present on a web page 
+ 
+ 
+IMPLEMENTATION 
+ 
+Installation 
+Step 1: 
+i) Go to the Chromium Driver website: https://chromedriver.chromium.org 
+ii) Download the latest stable release 
+iii) Ensure that your Chrome browser is updated to the latest version 
+ 
+Step 2: 
+i) Go to the Selenium website’s download page: https://www.selenium.dev/downloads/ 
+ii) Download the latest stable version of Selenium Server 
+ 
+Step 3: 
+i) Extract the jar file of Selenium Server Standalone and add it to the Eclipse project 
+ii) Right click on the Project in the Project Explorer ⟶ Build Path ⟶ Configure Build Path ⟶ 
+‘Libraries’ tab ⟶ Add External Jar 
+iii) Now, navigate to the Selenium Server Standalone jar, downloaded earlier and add it. 
+ 
+Java based Selenium Script 
+import org.openqa.selenium.By; 
+import org.openqa.selenium.chrome.ChromeDriver; 
+ 
+public class exp9 { 
+public static void main(String args[]){ 
+System.setProperty("webdriver.chrome.driver", "R:\\ST Lab \\Jar\\chromedriver.exe"); 
+ChromeDriver driver = new ChromeDriver(); 
+driver.manage().window().maximize(); 
+driver.get("https://www.msn.com"); 
+List<WebElement> linksList = driver.findElements(By.xpath("//a")); 
+int linkCount = linksList.size(); 
+System.out.println("Total number of links in the webpage: "+linkCount); 
+List<WebElement> elementsList = driver.findElements(By.xpath("//*")); 
+
+=== PAGE 47 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+int elementsCount = elementsList.size(); 
+System.out.println("Total number of elements in the webpage: "+elementsCount); 
+} 
+} 
+EXECUTION 
+ 
+ 
+ 
+RESULT: Thus, the above program, written and executed using selenium web driver has successfully 
+displayed the total number of links and elements in the given webpage. 
+
+=== PAGE 48 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+Experiment: 10 
+Write a test program to demonstrate URL and title check point 
+ 
+ 
+IMPLEMENTATION 
+ 
+Installation 
+Step 1: 
+i) Go to the Chromium Driver website: https://chromedriver.chromium.org 
+ii) Download the latest stable release 
+iii) Ensure that your Chrome browser is updated to the latest version 
+ 
+Step 2: 
+i) Go to the Selenium website’s download page: https://www.selenium.dev/downloads/ 
+ii) Download the latest stable version of Selenium Server 
+ 
+Step 3: 
+i) Extract the jar file of Selenium Server Standalone and add it to the Eclipse project 
+ii) Right click on the Project in the Project Explorer ⟶ Build Path ⟶ Configure Build Path ⟶ 
+‘Libraries’ tab ⟶ Add External Jar 
+iii) Now, navigate to the Selenium Server Standalone jar, downloaded earlier and add it. 
+ 
+Java based Selenium Script 
+import org.openqa.selenium.By; 
+import org.openqa.selenium.chrome.ChromeDriver; 
+public class exp10 { 
+public static void main(String args[]){ 
+System.setProperty("webdriver.chrome.driver", "R:\\ST Lab \\Jar\\chromedriver.exe"); 
+ChromeDriver driver = new ChromeDriver(); 
+driver.manage().window().maximize(); 
+ 
+driver.get("https://en.wikipedia.org/wiki/Wikipedia"); 
+String url = driver.getCurrentUrl(); 
+System.out.println("Current URL: " + url); 
+if(url.equals("https://en.wikipedia.org/wiki/Wikipedia")) 
+System.out.println("URL matches!"); 
+else 
+System.out.println("URL doesn't match."); 
+driver.get("https://www.google.com"); 
+
+=== PAGE 49 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+String title = driver.getTitle(); 
+System.out.println("Current Title: " + title); 
+if(title.equals("Google")) 
+System.out.println("Title matches!"); 
+else 
+ 
+} 
+} 
+ 
+System.out.println("Title doesn't match."); 
+EXECUTION 
+ 
+ 
+
+=== PAGE 50 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+ 
+ 
+RESULT: Thus, the above program, written and executed using selenium web driver has successfully 
+displayed and verified the URL and title of two different websites using check point. 
+
+=== PAGE 51 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+Experiment: 11 
+Write a test program to demonstrate selecting and deselecting option from multi select dropdown 
+ 
+IMPLEMENTATION 
+ 
+Installation 
+Step 1: 
+i) Go to the Chromium Driver website: https://chromedriver.chromium.org 
+ii) Download the latest stable release 
+ii) Ensure that your Chrome browser is updated to the latest version 
+ 
+Step 2: 
+i) Go to the Selenium website’s download page: https://www.selenium.dev/downloads/ 
+ii) Download the latest stable version of Selenium Server 
+ 
+Step 3: 
+i) Extract the jar file of Selenium Server Standalone and add it to the Eclipse project 
+ii) Right click on the Project in the Project Explorer ⟶ Build Path ⟶ Configure Build Path ⟶ 
+‘Libraries’ tab ⟶ Add External Jar 
+iii) Now, navigate to the Selenium Server Standalone jar, downloaded earlier and add it. 
+ 
+Java based Selenium Script 
+import java.util.List; 
+import org.openqa.selenium.By; 
+import org.openqa.selenium.WebDriver; 
+import org.openqa.selenium.WebElement; 
+import org.openqa.selenium.chrome.ChromeDriver; 
+import org.openqa.selenium.support.ui.Select; 
+public class exp11 { 
+ 
+public static void main(String[] args) throws InterruptedException { 
+System.setProperty("webdriver.chrome.driver", "R:\\ST Lab \\Jar\\chromedriver.exe"); 
+ChromeDriver driver = new ChromeDriver(); 
+driver.manage().window().maximize(); 
+ 
+driver.get("file:///R:\\ST Lab\\multiselect.html"); 
+Select select = new Select(driver.findElement(By.id("depts"))); 
+
+=== PAGE 52 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+System.out.println("The multiselect options are: "); 
+List<WebElement> options = select.getOptions(); 
+for(WebElement option: options) 
+System.out.println(option.getText()); 
+System.out.println("Is the selected element a multiselect element?: "+ select.isMultiple()); 
+if(select.isMultiple()){ 
+System.out.println("Selecting option ECE using its index."); 
+select.selectByIndex(2); 
+Thread.sleep(4000); 
+System.out.println("Selecting option ISE using its value."); 
+select.selectByValue("ise"); 
+Thread.sleep(4000); 
+System.out.println("Selecting option CSE using its visible text."); 
+select.selectByVisibleText("CSE"); 
+Thread.sleep(4000); 
+System.out.println("The selected options are: "); 
+options = select.getAllSelectedOptions(); 
+for(WebElement option: options) 
+System.out.println(option.getText()); 
+System.out.println("Deselecting option ECE using its index."); 
+select.deselectByIndex(2); 
+Thread.sleep(4000); 
+System.out.println("Deselecting option ISE using its value."); 
+select.deselectByValue("ise"); 
+Thread.sleep(4000); 
+System.out.println("The selected values after deselecting some options are: "); 
+options = select.getAllSelectedOptions(); 
+for(WebElement option: options) 
+System.out.println(option.getText()); 
+System.out.println("Deselecting all options."); 
+select.deselectAll(); 
+} 
+} 
+} 
+
+=== PAGE 53 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+HTML code for Multiselect Page 
+<h1> 
+Select and Deselect Departments 
+</h1> 
+<form>  
+ 
+<select multiple name="depts" id="depts"> 
+<option value="cse">CSE</option> 
+<option value="ise">ISE</option> 
+<option value="ece">ECE</option> 
+<option value="eee">EEE</option> 
+</select> 
+</form> 
+ 
+ 
+ 
+EXECUTION 
+The HTML page having a Multiselect Element 
+ 
+
+=== PAGE 54 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+ 
+ 
+RESULT: Thus, the above program, written and executed using selenium web driver has successfully 
+tested the functionality of a multiselect element by selecting and deselecting various options. 
+
+=== PAGE 55 ===
+Software Testing Lab 
+22CSL72 
+ 
+ 
+ 
+Experiment: 12 
+Write a test program to demonstrate Synchronization 
+ 
+ 
+ 
+IMPLEMENTATION 
+ 
+Installation 
+Step 1: 
+i) Go to the Chromium Driver website: https://chromedriver.chromium.org 
+ii) Download the latest stable release 
+iii) Ensure that your Chrome browser is updated to the latest version 
+ 
+Step 2: 
+i) Go to the Selenium website’s download page: https://www.selenium.dev/downloads/ 
+ii) Download the latest stable version of Selenium Server 
+ 
+Step 3: 
+i) Extract the jar file of Selenium Server Standalone and add it to the Eclipse project 
+ii) Right click on the Project in the Project Explorer ⟶ Build Path ⟶ Configure Build Path ⟶ 
+‘Libraries’ tab ⟶ Add External Jar 
+iii) Now, navigate to the Selenium Server Standalone jar, downloaded earlier and add it. 
+ 
+Java based Selenium Script (Implicit Wait) 
+import java.util.concurrent.TimeUnit; 
+import org.openqa.selenium.NoSuchElementException; 
+import org.openqa.selenium.By; 
+import org.openqa.selenium.chrome.ChromeDriver; 
+ 
+public class exp12_implicit { 
+public static void main(String[] args){ 
+System.setProperty("webdriver.chrome.driver", "R:\\ST Lab \\Jar\\chromedriver.exe"); 
+ChromeDriver driver = new ChromeDriver(); 
+driver.manage().window().maximize(); 
+ 
+String eText = "Welcome"; 
+//Expected Text 
+String aText_1=""; 
+//Actual Text (Test 1) 
+String aText_2=""; 
+//Actual Text (Test 2) 
+
+=== PAGE 56 ===
+Software Testing Lab 
+22CSL72 
+public class exp12_explicit { 
+ 
+ 
+ 
+ 
+//***Using Implicit Wait*** 
+driver.get("file:///R:\\\\ST Lab\\sample.html"); 
+driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS); 
+ 
+//***Test 1 - Will Pass as element exists*** 
+try{ 
+aText_1 = driver.findElement(By.id("welcome")).getText(); 
+if (aText_1.equals(eText)) 
+System.out.println("Test 1 Passed using Implicit Wait"); 
+} 
+catch (NoSuchElementException e){ 
+System.out.println("Test 1 Failed using Implicit Wait"); 
+} 
+ 
+//***Test 2 - Will Fail after waiting for 10s as element doesn't exist**** 
+try{ 
+aText_2 = driver.findElement(By.id("abcd")).getText(); 
+if (aText_2.equals(eText)) 
+System.out.println("Test 2 Passed using Implicit Wait"); 
+} 
+catch (NoSuchElementException e){ 
+System.out.println("Test 2 Failed using Implicit Wait"); 
+} 
+} 
+} 
+ 
+Java based Selenium Script (Explicit Wait) 
+import org.openqa.selenium.By; 
+import org.openqa.selenium.TimeoutException; 
+import org.openqa.selenium.WebElement; 
+import org.openqa.selenium.chrome.ChromeDriver; 
+import org.openqa.selenium.support.ui.ExpectedConditions; 
+import org.openqa.selenium.support.ui.WebDriverWait; 
+
+=== PAGE 57 ===
+Software Testing Lab 
+22CSL72 
+} 
+ 
+ 
+ 
+ 
+public static void main(String[] args){ 
+System.setProperty("webdriver.chrome.driver", "R:\\ST Lab \\Jar\\chromedriver.exe"); 
+ 
+ChromeDriver driver = new ChromeDriver(); 
+driver.manage().window().maximize(); 
+String eText = "Welcome"; 
+//Expected Text 
+String aText_1=""; 
+//Actual Text (Test 1) 
+String aText_2=""; 
+//Actual Text (Test 2) 
+ 
+//***Using Explicit Wait*** 
+driver.get("file:///R:\\ST Lab\\sample.html"); 
+WebDriverWait wait = new WebDriverWait(driver, 10); 
+//***Test 1 - Will Pass as element exists*** 
+try{ 
+WebElement text_1 = 
+wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("welcome"))); 
+aText_1 = text_1.getText(); 
+if (aText_1.equals(eText)) 
+System.out.println("Test 1 Passed using Explicit Wait"); 
+} 
+catch (TimeoutException e){ 
+System.out.println("Test 1 Failed using Explicit Wait"); 
+} 
+//***Test 2 - Will Fail after waiting for 10s as element doesn't exist**** 
+try{ 
+WebElement text_2 = 
+wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("abcd"))); 
+aText_2 = text_2.getText(); 
+if (aText_2.equals(eText)) 
+System.out.println("Test 2 Passed using Explicit Wait"); 
+} 
+catch (TimeoutException e){ 
+System.out.println("Test 2 Failed using Explicit Wait"); 
+} 
+} 
+
+=== PAGE 58 ===
+ 
+Software Testing Lab 
+22CSL72 
+ 
+ 
+HTML code for Sample Page 
+<h1 id="welcome">Welcome</h1> 
+ 
+ 
+EXECUTION 
+The Sample HTML page 
+ 
+ 
+ 
+Implicit Wait 
+ 
+Explicit Wait 
+ 
+ 
+ 
+ 
+ 
+RESULT: Thus, the above program, written and executed using selenium web driver has 
+successfully demonstrated synchronization using implicit and explicit waits. 
+
